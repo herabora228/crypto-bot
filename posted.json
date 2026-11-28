@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/britanskij-regulyator-protestiruet-kvantovye-vychisleniya-dlya-borby-s-otmyvaniem-deneg",
-  "британскийрегуляторпротестируетквантовыевычислениядляборьбыс",
   "https://cointelegraph.com/news/paraguay-president-resigns-after-collapse-ueno-digital-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "paraguaypresidentresignsaftercollapseofuenodigitalbank",
   "https://decrypt.co/382632/openai-linux-security-flaws-exploit",
@@ -499,10 +497,11 @@
   "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
   "bankofjapanexploresbringingstablecoinsandtokenizedfinanceint",
   "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-  "latviascentralbankpushesbackonbitcoinreserveplanstakescautio"
+  "latviascentralbankpushesbackonbitcoinreserveplanstakescautio",
+  "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+  "aiusageissoaringbutspendinghasstalledhereswhatitmeans"
  ],
  "slots_done": [
-  "2026-11-22 11:30",
   "2026-11-22 13:00",
   "2026-11-22 14:30",
   "2026-11-22 16:00",
@@ -561,6 +560,7 @@
   "2026-11-28 16:00",
   "2026-11-28 17:30",
   "2026-11-28 19:00",
-  "2026-11-28 20:30"
+  "2026-11-28 20:30",
+  "2026-11-28 22:00"
  ]
 }
