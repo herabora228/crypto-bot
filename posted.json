@@ -1,9 +1,5 @@
 {
  "posted": [
-  "https://cointelegraph.com/news/paraguay-president-resigns-after-collapse-ueno-digital-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "paraguaypresidentresignsaftercollapseofuenodigitalbank",
-  "https://decrypt.co/382632/openai-linux-security-flaws-exploit",
-  "openaifound948linuxsecurityflawsandfiguredouthowtoexploitthe",
   "https://cointelegraph.com/news/binance-deribit-revoke-signalplus-api-fake-teams-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "binancederibitrevokesignalplusapikeysafterfaketeamsinviteatt",
   "https://decrypt.co/382672/doj-creates-super-intelligence-task-force-to-guard-against-ai-abuse",
@@ -499,10 +495,13 @@
   "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
   "latviascentralbankpushesbackonbitcoinreserveplanstakescautio",
   "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
-  "aiusageissoaringbutspendinghasstalledhereswhatitmeans"
+  "aiusageissoaringbutspendinghasstalledhereswhatitmeans",
+  "https://forklog.com/mask-rasskazal-o-zainteresovannosti-google-v-dopolnitelnyh-moshhnostyah-spacex",
+  "маскрассказалозаинтересованностиgoogleвдополнительныхмощност",
+  "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "musksaysgoogleisinterestedinrentingmorecomputingcapacityfrom"
  ],
  "slots_done": [
-  "2026-11-22 14:30",
   "2026-11-22 16:00",
   "2026-11-22 17:30",
   "2026-11-22 19:00",
@@ -561,6 +560,7 @@
   "2026-11-28 19:00",
   "2026-11-28 20:30",
   "2026-11-28 22:00",
-  "2026-11-29 09:00"
+  "2026-11-29 09:00",
+  "2026-11-29 10:00"
  ]
 }
