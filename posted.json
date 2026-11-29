@@ -1,9 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/bank-rossii-utverdil-spisok-kriptovalyut-dlya-nekvalifitsirovannyh-investorov",
-  "банкроссииутвердилсписоккриптовалютдлянеквалифицированныхинв",
-  "https://www.coindesk.com/business/2026/11/05/thailand-moves-to-block-bitget-as-crypto-exchange-s-local-acquisition-faces-uncertainty",
-  "thailandmovestoblockbitgetascryptoexchangeslocalacquisitionf",
   "https://forklog.com/nigeriya-vvela-litsenzirovanie-stejblkoinov-i-zapretila-algoritmicheskie-tokeny",
   "нигерияввелалицензированиестейблкоиновизапретилаалгоритмичес",
   "https://decrypt.co/382730/us-sanctions-45-more-targets-tied-to-alleged-crypto-scam-empire-prince-group",
@@ -499,10 +495,13 @@
   "https://forklog.com/news/ai/v-yaponii-uchastilis-krazhi-medi-s-sintoistskih-hramov-na-fone-ii-buma",
   "вяпонииучастилиськражимедиссинтоистскиххрамовнафонеиибума",
   "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
-  "binancefounderczblastsoutrageouslyfalsenetflixftxshowthealtr"
+  "binancefounderczblastsoutrageouslyfalsenetflixftxshowthealtr",
+  "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+  "whatisqwenaguidetoalibabasaimodelfamily",
+  "https://forklog.com/news/world-liberty-prodala-eth-i-snizila-tsenu-likvidatsii-zajma-pod-zalog-wlfi-na-fone-obvala",
+  "связанныйстрампомпроектwlfiпродалethсубыткомрадизащитысвоихт"
  ],
  "slots_done": [
-  "2026-11-22 22:00",
   "2026-11-23 09:00",
   "2026-11-23 10:00",
   "2026-11-23 11:30",
@@ -561,6 +560,7 @@
   "2026-11-29 11:30",
   "2026-11-29 13:00",
   "2026-11-29 14:30",
-  "2026-11-29 16:00"
+  "2026-11-29 16:00",
+  "2026-11-29 17:30"
  ]
 }
