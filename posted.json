@@ -1,9 +1,5 @@
 {
  "posted": [
-  "https://decrypt.co/382672/doj-creates-super-intelligence-task-force-to-guard-against-ai-abuse",
-  "dojcreatessuperintelligencetaskforcetoguardagainstaiabuse",
-  "https://www.coindesk.com/policy/2026/11/06/greece-approves-10-tax-on-crypto-gains-and-15-levy-on-defi-income",
-  "greeceapproves10taxoncryptogainsand15levyondefiincome",
   "https://decrypt.co/382692/zcashs-nu7-upgrade-goes-live-recycling-60-of-fees-to-fund-future-block-rewards",
   "zcashsnu7upgradegoesliverecycling60offeestofundfutureblockre",
   "https://www.coindesk.com/markets/2026/11/06/bitcoin-steadies-near-usd76-000-after-ai-led-selloff",
@@ -499,10 +495,13 @@
   "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "musksaysgoogleisinterestedinrentingmorecomputingcapacityfrom",
   "https://forklog.com/bank-latvii-ne-podderzhal-ideyu-natsionalnogo-bitkoin-rezerva",
-  "банклатвиинеподдержалидеюнациональногобиткоинрезерва"
+  "банклатвиинеподдержалидеюнациональногобиткоинрезерва",
+  "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "aiagentscanalreadymovemoneywhoisaccountablewhentheygetitwron",
+  "https://forklog.com/tether-dokupila-aktsii-bitkoin-majnera-bitdeer-na-10-mln",
+  "tetherдокупилаакциибиткоинмайнераbitdeerна10млн"
  ],
  "slots_done": [
-  "2026-11-22 17:30",
   "2026-11-22 19:00",
   "2026-11-22 20:30",
   "2026-11-22 22:00",
@@ -561,6 +560,7 @@
   "2026-11-28 22:00",
   "2026-11-29 09:00",
   "2026-11-29 10:00",
-  "2026-11-29 11:30"
+  "2026-11-29 11:30",
+  "2026-11-29 13:00"
  ]
 }
