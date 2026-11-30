@@ -1,9 +1,5 @@
 {
  "posted": [
-  "https://decrypt.co/382740/paraguay-protests-bitcoin-impeachment-vote-nears",
-  "paraguayprotestsoverbanklockoutintensifyasimpeachmentvotenea",
-  "https://cointelegraph.com/news/russia-finalizes-crypto-trading-rules-november-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "russiafinalizescryptotradingrulesaheadofnov17rollout",
   "https://cointelegraph.com/interview/trm-labs-binance-hack-interview?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "binancehackiscyberwartrmlabsexecutivesays",
   "https://forklog.com/news/pochemu-vzlom-binance-zastavit-birzhi-pozhertvovat-skorostyu",
@@ -499,10 +495,13 @@
   "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
   "bitcoinetfsshattermonthlyoutflowrecordwith55billionexitinnov",
   "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
-  "topcryptographersformreviewgroupasrumorsswirloveraibreakthro"
+  "topcryptographersformreviewgroupasrumorsswirloveraibreakthro",
+  "https://forklog.com/kitajskie-fiziki-prevzoshli-tochku-bezubytochnosti-v-avtonomnoj-korrektsii-kvantovyh-oshibok",
+  "китайскиефизикипревзошлиточкубезубыточностивавтономнойкоррек",
+  "https://forklog.com/ryad-rossijskih-brokerov-otlozhil-zapusk-torgov-usdt-iz-za-nds",
+  "рядроссийскихброкеровотложилзапускторговusdtиззандс"
  ],
  "slots_done": [
-  "2026-11-23 14:30",
   "2026-11-23 16:00",
   "2026-11-23 17:30",
   "2026-11-23 20:30",
@@ -561,6 +560,7 @@
   "2026-11-29 17:30",
   "2026-11-29 19:00",
   "2026-11-29 20:30",
-  "2026-11-30 09:00"
+  "2026-11-30 09:00",
+  "2026-11-30 10:00"
  ]
 }
