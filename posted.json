@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/news/ai/kitaj-ogranichil-peredachu-robototehnicheskih-tehnologij-softbank-na-fone-borby-za-fizicheskij-ii",
-  "китайограничилпередачуробототехническихтехнологийsoftbankнаф",
   "https://cointelegraph.com/magazine/bitcoin-holders-have-received-ecash-what-can-you-with-it?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "bitcoinholdershavereceivedecashwhatcanyoudowithit",
   "https://www.coindesk.com/business/2026/11/07/u-s-treasury-moves-to-cut-off-crypto-exchange-mexc-over-usd16-billion-in-alleged-illicit-flows",
@@ -499,10 +497,11 @@
   "https://decrypt.co/384300/jensen-huang-to-face-congress-amid-reports-megaspeed-booked-13b-for-nvidia-hardware",
   "jensenhuangtofacecongressamidreportsmegaspeedbooked13bfornvi",
   "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
-  "lasvegasfraudstergets12yearsinprisonfor24millionfakeaicrypto"
+  "lasvegasfraudstergets12yearsinprisonfor24millionfakeaicrypto",
+  "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+  "nvidiashuangpushesbackonchinaspyconcernsaheadofcloseddoorcon"
  ],
  "slots_done": [
-  "2026-11-24 17:30",
   "2026-11-24 19:00",
   "2026-11-24 20:30",
   "2026-11-24 22:00",
@@ -561,6 +560,7 @@
   "2026-12-01 09:00",
   "2026-12-01 11:30",
   "2026-12-01 14:30",
-  "2026-12-01 16:00"
+  "2026-12-01 16:00",
+  "2026-12-01 17:30"
  ]
 }
