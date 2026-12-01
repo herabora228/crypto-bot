@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://cointelegraph.com/magazine/bitcoin-holders-have-received-ecash-what-can-you-with-it?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "bitcoinholdershavereceivedecashwhatcanyoudowithit",
   "https://www.coindesk.com/business/2026/11/07/u-s-treasury-moves-to-cut-off-crypto-exchange-mexc-over-usd16-billion-in-alleged-illicit-flows",
   "ustreasurymovestocutoffcryptoexchangemexcover16billioninalle",
   "https://www.coindesk.com/business/2026/11/07/binance-users-in-some-european-countries-told-to-pull-crypto-before-fees-kick-in-with-accounts-closing-by-year-end",
@@ -499,10 +497,11 @@
   "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
   "lasvegasfraudstergets12yearsinprisonfor24millionfakeaicrypto",
   "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
-  "nvidiashuangpushesbackonchinaspyconcernsaheadofcloseddoorcon"
+  "nvidiashuangpushesbackonchinaspyconcernsaheadofcloseddoorcon",
+  "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "nvidiaceofacescloseddoorcongressionalpaneloverchinasecurityc"
  ],
  "slots_done": [
-  "2026-11-24 19:00",
   "2026-11-24 20:30",
   "2026-11-24 22:00",
   "2026-11-25 09:00",
@@ -561,6 +560,7 @@
   "2026-12-01 11:30",
   "2026-12-01 14:30",
   "2026-12-01 16:00",
-  "2026-12-01 17:30"
+  "2026-12-01 17:30",
+  "2026-12-01 19:00"
  ]
 }
