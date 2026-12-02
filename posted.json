@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/riverlane-predstavila-novyj-metod-korrektsii-kvantovyh-oshibok",
-  "riverlaneпредставилановыйметодкоррекцииквантовыхошибок",
   "https://forklog.com/news/ai/bloomberg-investory-pereklyuchilis-na-rynki-kitaya-i-indii-posle-obvala-aktsij-ii-kompanij",
   "bloombergинвесторыпереключилисьнарынкикитаяииндиипослеобвала",
   "https://cointelegraph.com/news/amsterdam-data-center-protesters-break-into-construction-site-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -499,10 +497,11 @@
   "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "bitcoinetfoutflowstreaknearsrecordasholdersface25losses",
   "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "trumpbackedworldlibertyfacesoccreviewoverusd1depeg"
+  "trumpbackedworldlibertyfacesoccreviewoverusd1depeg",
+  "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "dutchcopdutchcopjailedforstealingcryptousingpolicerecords"
  ],
  "slots_done": [
-  "2026-11-25 13:00",
   "2026-11-25 14:30",
   "2026-11-25 16:00",
   "2026-11-25 17:30",
@@ -561,6 +560,7 @@
   "2026-12-01 22:00",
   "2026-12-02 09:00",
   "2026-12-02 10:00",
-  "2026-12-02 11:30"
+  "2026-12-02 11:30",
+  "2026-12-02 13:00"
  ]
 }
