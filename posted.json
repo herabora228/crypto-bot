@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://cointelegraph.com/news/binances-finance-chief-kaiser-ng-to-leave-company-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "binancesfinancechiefkaiserngtoleavecompanyreportsays",
   "https://cointelegraph.com/news/binance-france-emails-announce-closure-of-its-users-accounts-on-dec-31?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "binancefranceemailsannounceclosureofitsusersaccountsondec31",
   "https://decrypt.co/382761/bitcoin-developer-quantum-landmines-losing-bet",
@@ -499,10 +497,11 @@
   "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "exclusivehowthorchainreopenedethertradingafterthe15bbybithac",
   "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
-  "youvebeenservedbinancesendscourtorderstohackersusingbitcoind"
+  "youvebeenservedbinancesendscourtorderstohackersusingbitcoind",
+  "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
+  "cryptoprimebrokerfalconxweighscapitalraiseaheadofpotentialus"
  ],
  "slots_done": [
-  "2026-11-25 19:00",
   "2026-11-25 20:30",
   "2026-11-26 09:00",
   "2026-11-26 10:00",
@@ -561,6 +560,7 @@
   "2026-12-02 13:00",
   "2026-12-02 14:30",
   "2026-12-02 16:00",
-  "2026-12-02 19:00"
+  "2026-12-02 19:00",
+  "2026-12-02 20:30"
  ]
 }
