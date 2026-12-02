@@ -1,9 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/news/ai/bloomberg-investory-pereklyuchilis-na-rynki-kitaya-i-indii-posle-obvala-aktsij-ii-kompanij",
-  "bloombergинвесторыпереключилисьнарынкикитаяииндиипослеобвала",
-  "https://cointelegraph.com/news/amsterdam-data-center-protesters-break-into-construction-site-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "amsterdamprotestersbreakintomicrosoftdatacenterconstructions",
   "https://forklog.com/sotrudnik-fbr-ispolzoval-sluzhebnyj-dostup-dlya-krazhi-kriptovalyuty-na-2-5-mln",
   "сотрудникфбриспользовалслужебныйдоступдлякражикриптовалютына",
   "https://forklog.com/news/ai/strany-yugo-vostochnoj-azii-nachali-ogranichivat-stroitelstvo-data-tsentrov",
@@ -499,10 +495,13 @@
   "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "trumpbackedworldlibertyfacesoccreviewoverusd1depeg",
   "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "dutchcopdutchcopjailedforstealingcryptousingpolicerecords"
+  "dutchcopdutchcopjailedforstealingcryptousingpolicerecords",
+  "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
+  "liveupdatesbitcoinholdingnear60000withinterestratesbackonthe",
+  "https://forklog.com/news/spotovye-obemy-torgov-bitkoinom-vyrosli-na-33-na-fone-noyabrskogo-obvala",
+  "спотовыеобъемыторговбиткоиномвырослина33нафоненоябрьскогообв"
  ],
  "slots_done": [
-  "2026-11-25 14:30",
   "2026-11-25 16:00",
   "2026-11-25 17:30",
   "2026-11-25 19:00",
@@ -561,6 +560,7 @@
   "2026-12-02 09:00",
   "2026-12-02 10:00",
   "2026-12-02 11:30",
-  "2026-12-02 13:00"
+  "2026-12-02 13:00",
+  "2026-12-02 14:30"
  ]
 }
