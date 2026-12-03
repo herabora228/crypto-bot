@@ -1,9 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/business/2026/11/08/stablecoin-growth-has-stalled-the-payments-boom-hasn-t",
-  "stablecoingrowthhasstalledthepaymentsboomhasnt",
-  "https://forklog.com/news/polymarket-nachala-proverku-podozritelnyh-stavok-na-vyborah-v-ssha",
-  "polymarketначалапроверкуподозрительныхставокнавыборахвсша",
   "https://www.coindesk.com/policy/2026/11/08/what-the-election-results-mean-for-crypto-state-of-crypto",
   "whattheelectionresultsmeanforcryptostateofcrypto",
   "https://forklog.com/cryptorium/chto-takoe-zaboj-svinej-i-kak-rabotaet-eta-kriptoafera",
@@ -499,10 +495,13 @@
   "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
   "bitcoinplungesdoubledigitsasbigtechurgesswitchtopostquantumc",
   "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
-  "morningminutebitcoinplummetsasthensawarnspostquantumcryptone"
+  "morningminutebitcoinplummetsasthensawarnspostquantumcryptone",
+  "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+  "saylorsstrategyhasthecashtosurvivebitcoinsplungebuttherealte",
+  "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "skycofounderresignsasfoundationdirectorafterliquiditycrunch"
  ],
  "slots_done": [
-  "2026-11-26 14:30",
   "2026-11-26 16:00",
   "2026-11-26 17:30",
   "2026-11-26 19:00",
@@ -561,6 +560,7 @@
   "2026-12-03 09:00",
   "2026-12-03 10:00",
   "2026-12-03 11:30",
-  "2026-12-03 14:30"
+  "2026-12-03 14:30",
+  "2026-12-03 16:00"
  ]
 }
