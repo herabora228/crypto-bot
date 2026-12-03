@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/markets/2026/11/08/these-finland-homes-get-free-heat-from-bitcoin-miners-as-long-as-btc-stays-above-usd70-000",
-  "thesefinlandhomesgetfreeheatfrombitcoinminersaslongasbtcstay",
   "https://www.coindesk.com/business/2026/11/08/stablecoin-growth-has-stalled-the-payments-boom-hasn-t",
   "stablecoingrowthhasstalledthepaymentsboomhasnt",
   "https://forklog.com/news/polymarket-nachala-proverku-podozritelnyh-stavok-na-vyborah-v-ssha",
@@ -499,10 +497,11 @@
   "https://forklog.com/news/ai/anb-prizvalo-uskorit-perehod-na-postkvantovuyu-kriptografiyu-posle-otkrytij-ii-kompanij",
   "анбпризвалоускоритьпереходнапостквантовуюкриптографиюпослеот",
   "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
-  "bitcoinplungesdoubledigitsasbigtechurgesswitchtopostquantumc"
+  "bitcoinplungesdoubledigitsasbigtechurgesswitchtopostquantumc",
+  "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
+  "morningminutebitcoinplummetsasthensawarnspostquantumcryptone"
  ],
  "slots_done": [
-  "2026-11-26 13:00",
   "2026-11-26 14:30",
   "2026-11-26 16:00",
   "2026-11-26 17:30",
@@ -561,6 +560,7 @@
   "2026-12-02 22:00",
   "2026-12-03 09:00",
   "2026-12-03 10:00",
-  "2026-12-03 11:30"
+  "2026-12-03 11:30",
+  "2026-12-03 14:30"
  ]
 }
