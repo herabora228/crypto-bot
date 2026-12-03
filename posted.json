@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://decrypt.co/382761/bitcoin-developer-quantum-landmines-losing-bet",
-  "thisbitcoindevelopersideawouldmakequantumattacksalosingbet",
   "https://forklog.com/news/byvshij-sotrudnik-holograph-poluchil-pyat-let-tyurmy-za-krazhu-1-mlrd-tokenov-hlg",
   "бывшийсотрудникholographполучилпятьлеттюрьмызакражу1млрдтоке",
   "https://www.coindesk.com/markets/2026/11/08/these-finland-homes-get-free-heat-from-bitcoin-miners-as-long-as-btc-stays-above-usd70-000",
@@ -499,10 +497,11 @@
   "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
   "cryptoprimebrokerfalconxweighscapitalraiseaheadofpotentialus",
   "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
-  "perplexityfendedoffanautonomousaihackerusingitsownai"
+  "perplexityfendedoffanautonomousaihackerusingitsownai",
+  "https://forklog.com/news/ai/anb-prizvalo-uskorit-perehod-na-postkvantovuyu-kriptografiyu-posle-otkrytij-ii-kompanij",
+  "анбпризвалоускоритьпереходнапостквантовуюкриптографиюпослеот"
  ],
  "slots_done": [
-  "2026-11-26 10:00",
   "2026-11-26 11:30",
   "2026-11-26 13:00",
   "2026-11-26 14:30",
@@ -561,6 +560,7 @@
   "2026-12-02 19:00",
   "2026-12-02 20:30",
   "2026-12-02 22:00",
-  "2026-12-03 09:00"
+  "2026-12-03 09:00",
+  "2026-12-03 10:00"
  ]
 }
