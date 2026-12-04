@@ -1,11 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/bitmine-uvelichila-rezerv-do-6-07-mln-eth",
-  "bitmineувеличиларезервдо607млнeth",
-  "https://www.coindesk.com/tech/2026/11/09/a-bitcoin-block-just-neared-a-2015-transaction-record-but-paid-only-usd180-in-fees",
-  "abitcoinblockjustneareda2015transactionrecordbutpaidonly180i",
-  "https://decrypt.co/382859/solana-tokenized-stock-venue-formation-sec",
-  "solanasetforanothertokenizedstockvenueasformationnotifiesthe",
   "https://decrypt.co/382861/bitcoin-limbo-stocks-rebound-us-inflation",
   "bitcoininlimboasstocksreboundaheadofusinflationreport",
   "https://cointelegraph.com/news/north-korean-hackers-memecoins-launder-binance-hack-elliptic?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -499,10 +493,15 @@
   "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
   "hyperliquidsaysitsmainblockchainiswellpositionedtomovetopost",
   "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "hardwarewalletimplantsmayshareasourcemarkkarpelssays"
+  "hardwarewalletimplantsmayshareasourcemarkkarpelssays",
+  "https://forklog.com/news/ai/deepseek-i-moonshot-zanyalis-razrabotkoj-ii-dlya-robotov",
+  "deepseekиmoonshotзанялисьразработкойиидляроботов",
+  "https://forklog.com/exclusive/krosschejn-svopy-v-2026-godu-kak-rabotayut-mosty-intenty-i-rfq",
+  "кроссчейнсвопыв2026годукакработаютмостыинтентыиrfq",
+  "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+  "earlybitcoinminersmove183millioninbtctonewaddressesinapparen"
  ],
  "slots_done": [
-  "2026-11-27 11:30",
   "2026-11-27 13:00",
   "2026-11-27 14:30",
   "2026-11-27 19:00",
@@ -561,6 +560,7 @@
   "2026-12-03 20:30",
   "2026-12-04 09:00",
   "2026-12-04 10:00",
-  "2026-12-04 11:30"
+  "2026-12-04 11:30",
+  "2026-12-04 13:00"
  ]
 }
