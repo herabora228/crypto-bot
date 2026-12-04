@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://cointelegraph.com/markets/bitcoin-price-global-tightening-binance-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "bitcoinmaybenefitasglobaltighteningslowsbinanceresearchsays",
   "https://forklog.com/news/inflyatsiya-v-ssha-prevysila-prognoz-i-usilila-ozhidaniya-povysheniya-stavki-frs",
   "инфляциявсшапревысилапрогнозиусилилаожиданияповышенияставкиф",
   "https://www.coindesk.com/markets/2026/11/10/emb-10-am-et-plume-affiliate-gets-the-legal-green-light-to-trade-regulated-security-entitlements-onchain",
@@ -499,10 +497,11 @@
   "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
   "markcubanturnsbearishonbitcoinbutholdsmillionsjustincase",
   "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
-  "bitcoincrashesbelow50kascryptofearhitsrecordlowwhatsnext"
+  "bitcoincrashesbelow50kascryptofearhitsrecordlowwhatsnext",
+  "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "memecoinshadtowalksotokenizedrwascouldrunsolanaexec"
  ],
  "slots_done": [
-  "2026-11-28 09:00",
   "2026-11-28 10:00",
   "2026-11-28 11:30",
   "2026-11-28 13:00",
@@ -561,6 +560,7 @@
   "2026-12-04 16:00",
   "2026-12-04 17:30",
   "2026-12-04 19:00",
-  "2026-12-04 20:30"
+  "2026-12-04 20:30",
+  "2026-12-04 22:00"
  ]
 }
