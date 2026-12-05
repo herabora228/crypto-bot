@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://decrypt.co/382956/elon-musk-calls-claude-opus-5-5-masterpiece-grok-wont-match",
-  "elonmuskcallsclaudeopus55amasterpieceadmitsgrok48wontmatchit",
   "https://decrypt.co/382962/grayscale-bets-1-million-on-zcash-as-privacy-coin-tumbles",
   "grayscalebets1milliononzcashasprivacycointumbles",
   "https://decrypt.co/382974/nvidia-erases-2026-gains-republicans-threaten-ceo-subpoena",
@@ -499,10 +497,11 @@
   "https://forklog.com/news/espresso-ispytala-v-mejnnete-bitkoina-sposob-zashhity-ot-kvantovyh-atak",
   "espressoиспыталавмейннетебиткоинаспособзащитыотквантовыхатак",
   "https://forklog.com/ibm-sokratila-trebovaniya-k-resursam-dlya-kvantovoj-faktorizatsii-chisel-bolee-chem-vdvoe",
-  "ibmсократилатребованиякресурсамдляквантовойфакторизациичисел"
+  "ibmсократилатребованиякресурсамдляквантовойфакторизациичисел",
+  "https://forklog.com/news/perevod-staryh-btc-prinyali-za-aktivnost-satoshi-nakamoto",
+  "переводстарыхbtcпринялизаактивностьсатошинакамото"
  ],
  "slots_done": [
-  "2026-11-28 16:00",
   "2026-11-28 17:30",
   "2026-11-28 19:00",
   "2026-11-28 20:30",
@@ -561,6 +560,7 @@
   "2026-12-05 09:00",
   "2026-12-05 10:00",
   "2026-12-05 11:30",
-  "2026-12-05 13:00"
+  "2026-12-05 13:00",
+  "2026-12-05 14:30"
  ]
 }
