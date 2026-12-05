@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/policy/2026/11/10/warren-what-is-white-house-doing-to-prevent-a-repeat-of-teleprompter-s-trump-bets",
-  "warrenwhatiswhitehousedoingtopreventarepeatofteleprompterstr",
   "https://cointelegraph.com/news/kimber-digital-securities-broker-dealer-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "kimberdigitalsecuritiesgainsbrokerdealerstatusfortokenizedas",
   "https://cointelegraph.com/news/sec-crypto-cases-enforcement-actions-fall-23-2025?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -499,10 +497,11 @@
   "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
   "fincendelaysustransferbanoncryptoexchangemexcovermoneylaunde",
   "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
-  "iranrestrictsbankwithdrawalsat8cryptoexchangesasrialweakensa"
+  "iranrestrictsbankwithdrawalsat8cryptoexchangesasrialweakensa",
+  "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+  "rippleceosays2028nolongersoonenoughforquantumsafexrp"
  ],
  "slots_done": [
-  "2026-11-28 20:30",
   "2026-11-28 22:00",
   "2026-11-29 09:00",
   "2026-11-29 10:00",
@@ -561,6 +560,7 @@
   "2026-12-05 13:00",
   "2026-12-05 14:30",
   "2026-12-05 16:00",
-  "2026-12-05 17:30"
+  "2026-12-05 17:30",
+  "2026-12-05 19:00"
  ]
 }
