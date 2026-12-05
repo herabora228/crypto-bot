@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/business/2026/11/10/goldman-sachs-citi-among-banks-said-to-commit-usd270-million-to-stablecoin-venture",
-  "goldmansachscitiamongbankssaidtocommit270milliontostablecoin",
   "https://decrypt.co/382956/elon-musk-calls-claude-opus-5-5-masterpiece-grok-wont-match",
   "elonmuskcallsclaudeopus55amasterpieceadmitsgrok48wontmatchit",
   "https://decrypt.co/382962/grayscale-bets-1-million-on-zcash-as-privacy-coin-tumbles",
@@ -499,10 +497,11 @@
   "https://forklog.com/news/soosnovatel-f2pool-predlozhil-peredavat-majneram-neaktivnye-bitkoiny",
   "соосновательf2poolпредложилпередаватьмайнерамнеактивныебитко",
   "https://forklog.com/news/espresso-ispytala-v-mejnnete-bitkoina-sposob-zashhity-ot-kvantovyh-atak",
-  "espressoиспыталавмейннетебиткоинаспособзащитыотквантовыхатак"
+  "espressoиспыталавмейннетебиткоинаспособзащитыотквантовыхатак",
+  "https://forklog.com/ibm-sokratila-trebovaniya-k-resursam-dlya-kvantovoj-faktorizatsii-chisel-bolee-chem-vdvoe",
+  "ibmсократилатребованиякресурсамдляквантовойфакторизациичисел"
  ],
  "slots_done": [
-  "2026-11-28 14:30",
   "2026-11-28 16:00",
   "2026-11-28 17:30",
   "2026-11-28 19:00",
@@ -561,6 +560,7 @@
   "2026-12-04 22:00",
   "2026-12-05 09:00",
   "2026-12-05 10:00",
-  "2026-12-05 11:30"
+  "2026-12-05 11:30",
+  "2026-12-05 13:00"
  ]
 }
