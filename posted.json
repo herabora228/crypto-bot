@@ -1,9 +1,5 @@
 {
  "posted": [
-  "https://cointelegraph.com/news/sec-crypto-cases-enforcement-actions-fall-23-2025?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "secenforcementactionsfall24cryptocasesinspotlight",
-  "https://cointelegraph.com/news/bitget-wallet-crypto-phishing-risk-detections-surge?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "bitgetwalletreportssevenfoldjumpincryptophishingriskalerts",
   "https://www.coindesk.com/markets/2026/11/11/bitcoin-sits-out-stock-rebound-as-etf-outflows-extend-to-fourth-day",
   "bitcoinsitsoutstockreboundasetfoutflowsextendtofourthday",
   "https://cointelegraph.com/news/coreweave-stock-surges-pre-market-q3-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -499,10 +495,13 @@
   "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
   "rippleceosays2028nolongersoonenoughforquantumsafexrp",
   "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-  "bitcoinreboundsto44600asopenaianthropicdownplayencryptionthr"
+  "bitcoinreboundsto44600asopenaianthropicdownplayencryptionthr",
+  "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+  "ifanaihelpshackyourcompanywhopaysbigcompaniesdontreallyknow",
+  "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "binanceannouncespostquantumupgradeforblockchainsecurity"
  ],
  "slots_done": [
-  "2026-11-29 09:00",
   "2026-11-29 10:00",
   "2026-11-29 11:30",
   "2026-11-29 13:00",
@@ -561,6 +560,7 @@
   "2026-12-05 16:00",
   "2026-12-05 17:30",
   "2026-12-05 19:00",
-  "2026-12-05 20:30"
+  "2026-12-05 20:30",
+  "2026-12-05 22:00"
  ]
 }
