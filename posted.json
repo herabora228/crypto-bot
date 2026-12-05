@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://cointelegraph.com/news/kimber-digital-securities-broker-dealer-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "kimberdigitalsecuritiesgainsbrokerdealerstatusfortokenizedas",
   "https://cointelegraph.com/news/sec-crypto-cases-enforcement-actions-fall-23-2025?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "secenforcementactionsfall24cryptocasesinspotlight",
   "https://cointelegraph.com/news/bitget-wallet-crypto-phishing-risk-detections-surge?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -499,10 +497,11 @@
   "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
   "iranrestrictsbankwithdrawalsat8cryptoexchangesasrialweakensa",
   "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
-  "rippleceosays2028nolongersoonenoughforquantumsafexrp"
+  "rippleceosays2028nolongersoonenoughforquantumsafexrp",
+  "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+  "bitcoinreboundsto44600asopenaianthropicdownplayencryptionthr"
  ],
  "slots_done": [
-  "2026-11-28 22:00",
   "2026-11-29 09:00",
   "2026-11-29 10:00",
   "2026-11-29 11:30",
@@ -561,6 +560,7 @@
   "2026-12-05 14:30",
   "2026-12-05 16:00",
   "2026-12-05 17:30",
-  "2026-12-05 19:00"
+  "2026-12-05 19:00",
+  "2026-12-05 20:30"
  ]
 }
