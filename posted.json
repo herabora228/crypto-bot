@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://cointelegraph.com/news/us-data-center-restrictions-bitcoin-miners-edge-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "usdatacenterrestrictionscouldgivebitcoinminersanedgeinaithou",
   "https://forklog.com/news/volna-kiberatak-pobudila-yuzhnuyu-koreyu-usilit-zashhitu-kriptobirzh",
   "волнакибератакпобудилаюжнуюкореюусилитьзащитукриптобирж",
   "https://www.coindesk.com/policy/2026/11/12/india-s-financial-crimes-watchdog-raids-crypto-exchanges-coindcx-and-delta-over-alleged-illegal-cross-border-trades",
@@ -499,10 +497,11 @@
   "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "paywardwinsconditionaloccapprovalforusnationaltrustbank",
   "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
-  "thisa16zbackedprojectsaysitcanshieldbitcoinfromquantumattack"
+  "thisa16zbackedprojectsaysitcanshieldbitcoinfromquantumattack",
+  "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+  "peakfearbitcoinvixsurgedwaypastitspeakduringtheftxcollapseth"
  ],
  "slots_done": [
-  "2026-11-29 20:30",
   "2026-11-30 09:00",
   "2026-11-30 10:00",
   "2026-11-30 11:30",
@@ -561,6 +560,7 @@
   "2026-12-06 13:00",
   "2026-12-06 14:30",
   "2026-12-06 16:00",
-  "2026-12-06 17:30"
+  "2026-12-06 17:30",
+  "2026-12-06 19:00"
  ]
 }
