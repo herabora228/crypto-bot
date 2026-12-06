@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://cointelegraph.com/news/coreweave-stock-surges-pre-market-q3-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "coreweavestockjumps15premarketafterq3revenuebeatsestimates",
   "https://decrypt.co/382992/decrypt-becomes-first-news-publisher-to-offer-perps-trading-powered-by-solanas-phoenix",
   "decryptbecomesfirstnewspublishertoofferperpstradingpoweredby",
   "https://decrypt.co/383040/okx-ice-tokenized-stock-venue-sets-launch-crypto-companies-big-tech-opts-out",
@@ -499,10 +497,11 @@
   "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "binanceannouncespostquantumupgradeforblockchainsecurity",
   "https://forklog.com/fincen-na-30-dnej-otlozhil-zapret-na-perevody-s-uchastiem-mexc",
-  "fincenна30днейотложилзапретнапереводысучастиемmexc"
+  "fincenна30днейотложилзапретнапереводысучастиемmexc",
+  "https://forklog.com/garlinghaus-nazval-kvantovuyu-zashhitu-xrp-ledger-prioritetom-ripple-na-2027-god",
+  "гарлингхаусназвалквантовуюзащитуxrpledgerприоритетомrippleна"
  ],
  "slots_done": [
-  "2026-11-29 13:00",
   "2026-11-29 14:30",
   "2026-11-29 16:00",
   "2026-11-29 17:30",
@@ -561,6 +560,7 @@
   "2026-12-05 20:30",
   "2026-12-05 22:00",
   "2026-12-06 09:00",
-  "2026-12-06 10:00"
+  "2026-12-06 10:00",
+  "2026-12-06 11:30"
  ]
 }
