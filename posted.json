@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/news/volna-kiberatak-pobudila-yuzhnuyu-koreyu-usilit-zashhitu-kriptobirzh",
-  "волнакибератакпобудилаюжнуюкореюусилитьзащитукриптобирж",
   "https://www.coindesk.com/policy/2026/11/12/india-s-financial-crimes-watchdog-raids-crypto-exchanges-coindcx-and-delta-over-alleged-illegal-cross-border-trades",
   "indiasfinancialcrimeswatchdograidscryptoexchangescoindcxandd",
   "https://decrypt.co/383129/morning-minute-tokenized-stock-venues-are-launching-without-big-techs-approval",
@@ -499,10 +497,11 @@
   "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
   "thisa16zbackedprojectsaysitcanshieldbitcoinfromquantumattack",
   "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
-  "peakfearbitcoinvixsurgedwaypastitspeakduringtheftxcollapseth"
+  "peakfearbitcoinvixsurgedwaypastitspeakduringtheftxcollapseth",
+  "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+  "tornadocashuserstoldtocalmlywithdrawfundsasethereumfoundatio"
  ],
  "slots_done": [
-  "2026-11-30 09:00",
   "2026-11-30 10:00",
   "2026-11-30 11:30",
   "2026-11-30 14:30",
@@ -561,6 +560,7 @@
   "2026-12-06 14:30",
   "2026-12-06 16:00",
   "2026-12-06 17:30",
-  "2026-12-06 19:00"
+  "2026-12-06 19:00",
+  "2026-12-06 20:30"
  ]
 }
