@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/business/2026/11/12/jupiter-adds-anchorage-backed-usdgo-to-its-usd1-billion-solana-lending-platform",
-  "jupiteraddsanchoragebackedusdgotoits1billionsolanalendingpla",
   "https://decrypt.co/383098/anchorage-digital-stablecoins-settle-payments-visa-network",
   "anchoragedigitalsstablecoinscannowsettlepaymentsonvisasnetwo",
   "https://decrypt.co/383144/illinois-crypto-tax-draws-alliance-doj-banks-defi",
@@ -499,10 +497,11 @@
   "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
   "nsaweighssecurityclearancesforaicryptographyresearchreport",
   "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
-  "ukregulatorstarget2028forpermanenttokenizedsecuritiesregime"
+  "ukregulatorstarget2028forpermanenttokenizedsecuritiesregime",
+  "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "bitcoinsaisecurityrisksarehardertopredictthanquantumthreats"
  ],
  "slots_done": [
-  "2026-11-30 19:00",
   "2026-11-30 20:30",
   "2026-12-01 09:00",
   "2026-12-01 11:30",
@@ -561,6 +560,7 @@
   "2026-12-07 09:00",
   "2026-12-07 10:00",
   "2026-12-07 11:30",
-  "2026-12-07 13:00"
+  "2026-12-07 13:00",
+  "2026-12-07 14:30"
  ]
 }
