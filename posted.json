@@ -1,9 +1,5 @@
 {
  "posted": [
-  "https://cointelegraph.com/news/microsoft-365-global-outage-outlook-teams-ai-services?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "microsoft365outagehitsoutlookemailandteamscalendarsworldwide",
-  "https://forklog.com/news/v-kongresse-ssha-razoshlis-vo-mneniyah-o-razvitii-ii-infrastruktury",
-  "вконгрессесшаразошлисьвомненияхоразвитииииинфраструктуры",
   "https://forklog.com/luiziana-dobilas-vremennogo-zapreta-na-rabotu-rynkov-predskazanij",
   "луизианадобиласьвременногозапретанаработурынковпредсказаний",
   "https://forklog.com/news/v-reuters-nashli-zavisimost-kitajskih-ii-proektov-ot-nvidia",
@@ -499,10 +495,13 @@
   "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
   "nestlprobesbreachashackersdemand80millioninbitcoinormonero",
   "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-  "binancemoves15billioninbitcointonewwalletsamidaiquantumsecur"
+  "binancemoves15billioninbitcointonewwalletsamidaiquantumsecur",
+  "https://forklog.com/news/ai/ft-kontrabandisty-nachali-vvozit-chipy-nvidia-v-kitaj-cherez-evropu",
+  "ftконтрабандистыначаливвозитьчипыnvidiaвкитайчерезевропу",
+  "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "fidelitys340mhauldragsbitcoinetfsoutofslump"
  ],
  "slots_done": [
-  "2026-12-01 19:00",
   "2026-12-01 20:30",
   "2026-12-01 22:00",
   "2026-12-02 09:00",
@@ -561,6 +560,7 @@
   "2026-12-07 19:00",
   "2026-12-07 20:30",
   "2026-12-07 22:00",
-  "2026-12-08 09:00"
+  "2026-12-08 09:00",
+  "2026-12-08 10:00"
  ]
 }
