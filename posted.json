@@ -1,11 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/news/ai/uchastniki-ispytanij-nejroimplantov-potrebovali-bolshe-prav-i-menshe-ogranichenij",
-  "участникииспытанийнейроимплантовпотребовалибольшеправименьше",
-  "https://decrypt.co/383214/bitcoin-drops-to-69k-on-concentrated-liquidation-and-weakening-demand",
-  "bitcoindropsto69konconcentratedliquidationandweakeningdemand",
-  "https://cointelegraph.com/news/nakamoto-shares-fall-after-negative-q3-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "nakamotosharesfall6premarketafterq3revenueturnsnegative",
   "https://www.coindesk.com/business/2026/11/13/kraken-parent-payward-says-expansion-outside-crypto-trading-helps-cushion-revenue-decline",
   "krakenparentpaywardsaysexpansionoutsidecryptotradinghelpscus",
   "https://forklog.com/sec-tailanda-predlozhila-limit-na-operatsii-so-stejblkoinami",
@@ -499,10 +493,15 @@
   "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
   "morningminutetheinstitutionsbackbitcoinsquantumdefenseplan",
   "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "ecbtostartpontestestingonmay32027asparticipantsreach34"
+  "ecbtostartpontestestingonmay32027asparticipantsreach34",
+  "https://forklog.com/news/ai/meta-vypustila-brelok-dlya-ii-agenta-muse-v-stile-tamagochi",
+  "metaвыпустилабрелокдляииагентаmuseвстилетамагочи",
+  "https://forklog.com/krupnejshaya-assotsiatsiya-data-tsentrov-ssha-vvela-obyazatelnye-standarty",
+  "крупнейшаяассоциациядатацентровсшаввелаобязательныестандарты",
+  "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "shouldbitcoinhonoroldkeysifquantumcomputerscanforgesignature"
  ],
  "slots_done": [
-  "2026-12-02 10:00",
   "2026-12-02 11:30",
   "2026-12-02 13:00",
   "2026-12-02 14:30",
@@ -561,6 +560,7 @@
   "2026-12-08 10:00",
   "2026-12-08 11:30",
   "2026-12-08 14:30",
-  "2026-12-08 16:00"
+  "2026-12-08 16:00",
+  "2026-12-08 17:30"
  ]
 }
