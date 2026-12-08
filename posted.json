@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/sec-tailanda-predlozhila-limit-na-operatsii-so-stejblkoinami",
-  "secтаиландапредложилалимитнаоперациисостейблкоинами",
   "https://www.coindesk.com/markets/2026/11/13/bitcoin-heads-for-sixth-weekly-loss-as-anthropic-s-blockbuster-ipo-looms",
   "bitcoinheadsforsixthweeklylossasanthropicsblockbusteripoloom",
   "https://forklog.com/exclusive/ai/vsevidyashhee-oko-boga",
@@ -499,10 +497,11 @@
   "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "shouldbitcoinhonoroldkeysifquantumcomputerscanforgesignature",
   "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "cryptoin401ksgetsnewgroundrulesfromuslabordepartment"
+  "cryptoin401ksgetsnewgroundrulesfromuslabordepartment",
+  "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
+  "bitcoindevelopershaveaplanbifaiorquantumcomputersbreakitsfut"
  ],
  "slots_done": [
-  "2026-12-02 13:00",
   "2026-12-02 14:30",
   "2026-12-02 16:00",
   "2026-12-02 19:00",
@@ -561,6 +560,7 @@
   "2026-12-08 14:30",
   "2026-12-08 16:00",
   "2026-12-08 17:30",
-  "2026-12-08 20:30"
+  "2026-12-08 20:30",
+  "2026-12-08 22:00"
  ]
 }
