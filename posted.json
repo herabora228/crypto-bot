@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/markets/2026/11/13/bitcoin-heads-for-sixth-weekly-loss-as-anthropic-s-blockbuster-ipo-looms",
-  "bitcoinheadsforsixthweeklylossasanthropicsblockbusteripoloom",
   "https://forklog.com/exclusive/ai/vsevidyashhee-oko-boga",
   "всевидящееокобога",
   "https://forklog.com/vlasti-ssha-podali-isk-protiv-arkanzasa-iz-za-kalshi",
@@ -499,10 +497,11 @@
   "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "cryptoin401ksgetsnewgroundrulesfromuslabordepartment",
   "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
-  "bitcoindevelopershaveaplanbifaiorquantumcomputersbreakitsfut"
+  "bitcoindevelopershaveaplanbifaiorquantumcomputersbreakitsfut",
+  "https://forklog.com/news/hakery-atakovali-infrastrukturnogo-provajdera-validatorov-solana",
+  "хакерыатаковалиинфраструктурногопровайдеравалидаторовsolana"
  ],
  "slots_done": [
-  "2026-12-02 16:00",
   "2026-12-02 19:00",
   "2026-12-02 20:30",
   "2026-12-02 22:00",
@@ -561,6 +560,7 @@
   "2026-12-08 17:30",
   "2026-12-08 20:30",
   "2026-12-08 22:00",
-  "2026-12-09 09:00"
+  "2026-12-09 09:00",
+  "2026-12-09 10:00"
  ]
 }
