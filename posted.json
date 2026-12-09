@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/markets/2026/11/13/bitcoin-slides-to-usd68k-as-nvidia-turmoil-anthropic-ipo-fuel-broader-market-sell-off",
-  "bitcoinplungesto68000asanthropicipofrenzyaddstomarketjitters",
   "https://decrypt.co/383266/china-ai-pipeline-nvidia-chips-washington-restricts",
   "chinas32billionaipipelinestillcallsfornvidiachipswashingtonr",
   "https://decrypt.co/383267/jpmorgan-bitcoin-crypto-linked-holdings-approach-1-billion",
@@ -499,10 +497,11 @@
   "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto",
   "morningminutelabordepartmentopensthe401kdoortocrypto",
   "https://forklog.com/news/issledovateli-google-smodelirovali-kvantovuyu-ataku-na-klyuchi-bitkoina-za-21-sekundu",
-  "исследователиgoogleсмоделироваликвантовуюатакунаключибиткоин"
+  "исследователиgoogleсмоделироваликвантовуюатакунаключибиткоин",
+  "https://forklog.com/news/ai/byvshij-majner-giga-energy-privlek-465-mln-na-stroitelstvo-ii-data-tsentrov",
+  "бывшиймайнерgigaenergyпривлек465млннастроительствоиидатацент"
  ],
  "slots_done": [
-  "2026-12-03 09:00",
   "2026-12-03 10:00",
   "2026-12-03 11:30",
   "2026-12-03 14:30",
@@ -561,6 +560,7 @@
   "2026-12-09 10:00",
   "2026-12-09 11:30",
   "2026-12-09 14:30",
-  "2026-12-09 16:00"
+  "2026-12-09 16:00",
+  "2026-12-09 17:30"
  ]
 }
