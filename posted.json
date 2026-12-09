@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/exclusive/ai/vsevidyashhee-oko-boga",
-  "всевидящееокобога",
   "https://forklog.com/vlasti-ssha-podali-isk-protiv-arkanzasa-iz-za-kalshi",
   "властисшаподалиискпротиварканзасаиззаkalshi",
   "https://decrypt.co/383231/bitcoin-hits-12-week-low-fed-rate-fears-undo-summer-rally",
@@ -499,10 +497,11 @@
   "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
   "bitcoindevelopershaveaplanbifaiorquantumcomputersbreakitsfut",
   "https://forklog.com/news/hakery-atakovali-infrastrukturnogo-provajdera-validatorov-solana",
-  "хакерыатаковалиинфраструктурногопровайдеравалидаторовsolana"
+  "хакерыатаковалиинфраструктурногопровайдеравалидаторовsolana",
+  "https://forklog.com/news/gamestop-polnostyu-izbavilas-ot-bitkoin-rezervov",
+  "gamestopполностьюизбавиласьотбиткоинрезервов"
  ],
  "slots_done": [
-  "2026-12-02 19:00",
   "2026-12-02 20:30",
   "2026-12-02 22:00",
   "2026-12-03 09:00",
@@ -561,6 +560,7 @@
   "2026-12-08 20:30",
   "2026-12-08 22:00",
   "2026-12-09 09:00",
-  "2026-12-09 10:00"
+  "2026-12-09 10:00",
+  "2026-12-09 11:30"
  ]
 }
