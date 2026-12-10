@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://decrypt.co/383270/openai-anthropic-google-ai-giants-lawsuit-development-freeze",
-  "openaianthropicgoogleandotheraigiantsfacelawsuitdemandingdev",
   "https://www.coindesk.com/business/2026/11/14/ethereum-scaling-project-megaeth-slashes-staff-by-20-as-it-pursues-ai-business",
   "ethereumscalingprojectmegaethslashesstaffby20asitpursuesaibu",
   "https://decrypt.co/383280/the-week-jensen-huang-fell-how-spy-scandal-toppled-nvidia-ceo",
@@ -499,10 +497,11 @@
   "https://forklog.com/glava-anthropic-dario-amodei-stal-chelovekom-goda-po-versii-time",
   "главаanthropicдариоамодеисталчеловекомгодаповерсииtime",
   "https://forklog.com/news/kvantovaya-ugroza-ozhivila-spor-o-poteryannyh-bitkoinah-spustya-17-let-posle-slov-satoshi",
-  "квантоваяугрозаоживиласпоропотерянныхбиткоинахспустя17летпос"
+  "квантоваяугрозаоживиласпоропотерянныхбиткоинахспустя17летпос",
+  "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "bitcoinsinksto47kasusinflationdatafedoutlookweighonmarkets"
  ],
  "slots_done": [
-  "2026-12-04 11:30",
   "2026-12-04 13:00",
   "2026-12-04 14:30",
   "2026-12-04 16:00",
@@ -561,6 +560,7 @@
   "2026-12-10 11:30",
   "2026-12-10 13:00",
   "2026-12-10 14:30",
-  "2026-12-10 16:00"
+  "2026-12-10 16:00",
+  "2026-12-10 17:30"
  ]
 }
