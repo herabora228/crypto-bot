@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/news/smi-meta-nachala-testirovat-prilozhenie-dlya-rynkov-predskazanij",
-  "смиmetaначалатестироватьприложениедлярынковпредсказаний",
   "https://forklog.com/news/ai/aviaregulyator-ssha-vnedril-ii-sistemu-po-vsej-strane-vopreki-prizyvam-zakonodatelej",
   "авиарегуляторсшавнедрилиисистемуповсейстраневопрекипризывамз",
   "https://www.coindesk.com/policy/2026/11/13/britain-could-turn-wasted-scottish-wind-power-into-bitcoin-to-cut-its-usd1-3-billion-grid-bill",
@@ -499,10 +497,11 @@
   "https://forklog.com/news/ai/nscale-priostanovila-stroitelstvo-ii-kampusa-i-otkazalas-ot-sdelki-na-1-65-mlrd",
   "nscaleприостановиластроительствоиикампусаиотказаласьотсделки",
   "https://forklog.com/materinskaya-kompaniya-kraken-prisoedinilas-k-ukrainskoj-kriptoassotsiatsii",
-  "материнскаякомпанияkrakenприсоединиласькукраинскойкриптоассо"
+  "материнскаякомпанияkrakenприсоединиласькукраинскойкриптоассо",
+  "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
+  "eustrikesdealtocreatedigitaleurobannocashsigns"
  ],
  "slots_done": [
-  "2026-12-03 20:30",
   "2026-12-04 09:00",
   "2026-12-04 10:00",
   "2026-12-04 11:30",
@@ -561,6 +560,7 @@
   "2026-12-09 22:00",
   "2026-12-10 09:00",
   "2026-12-10 10:00",
-  "2026-12-10 11:30"
+  "2026-12-10 11:30",
+  "2026-12-10 13:00"
  ]
 }
