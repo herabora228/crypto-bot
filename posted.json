@@ -1,9 +1,5 @@
 {
  "posted": [
-  "https://decrypt.co/383278/openai-chatgpt-wallet-ai-agents-shop-without-crypto",
-  "openailauncheschatgptwallettoletaiagentsshopwithoutcrypto",
-  "https://www.coindesk.com/markets/2026/11/14/bitcoin-drifts-back-to-usd65-000-deep-value-zone-says-analyst",
-  "bitcoinslidesto3monthlowof65000asanalystflagsfourthcapitulat",
   "https://decrypt.co/383270/openai-anthropic-google-ai-giants-lawsuit-development-freeze",
   "openaianthropicgoogleandotheraigiantsfacelawsuitdemandingdev",
   "https://www.coindesk.com/business/2026/11/14/ethereum-scaling-project-megaeth-slashes-staff-by-20-as-it-pursues-ai-business",
@@ -499,10 +495,13 @@
   "https://forklog.com/news/ai/v-nashem-budushhem-net-mesta-robotam-ubijtsam-guterrish-prizval-k-mezhdunarodnomu-zapretu",
   "внашембудущемнетместароботамубийцамгутерришпризвалкмеждунаро",
   "https://forklog.com/razrabotchik-optimism-sokratil-okolo-poloviny-sotrudnikov",
-  "разработчикoptimismсократилоколополовинысотрудников"
+  "разработчикoptimismсократилоколополовинысотрудников",
+  "https://forklog.com/glava-anthropic-dario-amodei-stal-chelovekom-goda-po-versii-time",
+  "главаanthropicдариоамодеисталчеловекомгодаповерсииtime",
+  "https://forklog.com/news/kvantovaya-ugroza-ozhivila-spor-o-poteryannyh-bitkoinah-spustya-17-let-posle-slov-satoshi",
+  "квантоваяугрозаоживиласпоропотерянныхбиткоинахспустя17летпос"
  ],
  "slots_done": [
-  "2026-12-04 10:00",
   "2026-12-04 11:30",
   "2026-12-04 13:00",
   "2026-12-04 14:30",
@@ -561,6 +560,7 @@
   "2026-12-10 10:00",
   "2026-12-10 11:30",
   "2026-12-10 13:00",
-  "2026-12-10 14:30"
+  "2026-12-10 14:30",
+  "2026-12-10 16:00"
  ]
 }
