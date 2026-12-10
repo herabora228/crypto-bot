@@ -1,9 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/news/ai/aviaregulyator-ssha-vnedril-ii-sistemu-po-vsej-strane-vopreki-prizyvam-zakonodatelej",
-  "авиарегуляторсшавнедрилиисистемуповсейстраневопрекипризывамз",
-  "https://www.coindesk.com/policy/2026/11/13/britain-could-turn-wasted-scottish-wind-power-into-bitcoin-to-cut-its-usd1-3-billion-grid-bill",
-  "britaincouldturnwastedscottishwindpowerintobitcointocutits13",
   "https://decrypt.co/383278/openai-chatgpt-wallet-ai-agents-shop-without-crypto",
   "openailauncheschatgptwallettoletaiagentsshopwithoutcrypto",
   "https://www.coindesk.com/markets/2026/11/14/bitcoin-drifts-back-to-usd65-000-deep-value-zone-says-analyst",
@@ -499,10 +495,13 @@
   "https://forklog.com/materinskaya-kompaniya-kraken-prisoedinilas-k-ukrainskoj-kriptoassotsiatsii",
   "материнскаякомпанияkrakenприсоединиласькукраинскойкриптоассо",
   "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
-  "eustrikesdealtocreatedigitaleurobannocashsigns"
+  "eustrikesdealtocreatedigitaleurobannocashsigns",
+  "https://forklog.com/news/ai/v-nashem-budushhem-net-mesta-robotam-ubijtsam-guterrish-prizval-k-mezhdunarodnomu-zapretu",
+  "внашембудущемнетместароботамубийцамгутерришпризвалкмеждунаро",
+  "https://forklog.com/razrabotchik-optimism-sokratil-okolo-poloviny-sotrudnikov",
+  "разработчикoptimismсократилоколополовинысотрудников"
  ],
  "slots_done": [
-  "2026-12-04 09:00",
   "2026-12-04 10:00",
   "2026-12-04 11:30",
   "2026-12-04 13:00",
@@ -561,6 +560,7 @@
   "2026-12-10 09:00",
   "2026-12-10 10:00",
   "2026-12-10 11:30",
-  "2026-12-10 13:00"
+  "2026-12-10 13:00",
+  "2026-12-10 14:30"
  ]
 }
