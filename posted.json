@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/business/2026/11/14/kazakhstan-plans-tokenized-government-bonds-in-first-quarter-after-usd22-million-note-sale",
-  "kazakhstanplanstokenizedgovernmentbondsinfirstquarterafter22",
   "https://www.coindesk.com/policy/2026/11/14/uk-singapore-and-thailand-central-banks-test-cross-border-fx-settlement-as-stablecoins-gain-ground",
   "uksingaporeandthailandcentralbankstestcrossborderfxsettlemen",
   "https://cointelegraph.com/news/coinone-data-breach-phishing-identity-theft-customer-information?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -499,10 +497,11 @@
   "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "americanfortresspitchesfreequantumshieldforbitcoinwithblinds",
   "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
-  "coinbaseaimstomakeallitsstoredbitcoinquantumresistantbyjanua"
+  "coinbaseaimstomakeallitsstoredbitcoinquantumresistantbyjanua",
+  "https://forklog.com/goldman-sachs-otkazalsya-ot-zapuska-dohodnogo-bitkoin-etf",
+  "goldmansachsотказалсяотзапускадоходногобиткоинetf"
  ],
  "slots_done": [
-  "2026-12-04 17:30",
   "2026-12-04 19:00",
   "2026-12-04 20:30",
   "2026-12-04 22:00",
@@ -561,6 +560,7 @@
   "2026-12-10 17:30",
   "2026-12-10 20:30",
   "2026-12-10 22:00",
-  "2026-12-11 09:00"
+  "2026-12-11 09:00",
+  "2026-12-11 10:00"
  ]
 }
