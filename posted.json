@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/markets/2026/11/16/bitcoin-slips-to-usd64-000-after-usd2-billion-weekend-flush",
-  "bitcoinslipsafterreboundingfromjuly14lowthattriggered2billio",
   "https://forklog.com/strategy-narastila-bitkoin-rezerv-na-485-btc-i-napravila-228-mln-na-strc",
   "strategyнарастилабиткоинрезервна485btcинаправила228млннаstrc",
   "https://decrypt.co/383322/solana-drops-mainnet-beta-after-six-years",
@@ -499,10 +497,11 @@
   "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
   "howaiishuntingbugsincryptocodeandcryptography",
   "https://forklog.com/exclusive/ai/kak-strah-pered-ii-obrushil-bitkoin",
-  "какстрахпередииобрушилбиткоин"
+  "какстрахпередииобрушилбиткоин",
+  "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "scaramuccisaysbitcoinspricemaydropintothelow30000rangereport"
  ],
  "slots_done": [
-  "2026-12-06 09:00",
   "2026-12-06 10:00",
   "2026-12-06 11:30",
   "2026-12-06 13:00",
@@ -561,6 +560,7 @@
   "2026-12-12 13:00",
   "2026-12-12 14:30",
   "2026-12-12 16:00",
-  "2026-12-12 17:30"
+  "2026-12-12 17:30",
+  "2026-12-12 19:00"
  ]
 }
