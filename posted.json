@@ -1,9 +1,5 @@
 {
  "posted": [
-  "https://decrypt.co/383522/scattered-spider-hacker-sentenced-to-6-years-over-11-6m-in-stolen-crypto",
-  "scatteredspiderhackersentencedto6yearsover116minstolencrypto",
-  "https://www.coindesk.com/markets/2026/11/18/bitcoin-drops-as-nvidia-earnings-report-drives-stock-index-futures-higher",
-  "bitcoindropsasnvidiaearningsreportdrivesstockindexfutureshig",
   "https://forklog.com/news/ai/reuters-kitaj-obuchal-ii-modeli-na-otvetah-amerikanskih-sistem",
   "reutersкитайобучалиимоделинаответахамериканскихсистем",
   "https://decrypt.co/383533/movie2k-defendant-could-hand-over-40000-bitcoin-to-end-trial-and-stay-a-billionaire",
@@ -499,10 +495,13 @@
   "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
   "bitcoinwalletmakertrezorsaysmorecustomerdatahasbeenexposed",
   "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
-  "bitmineisoneweeklybuyawayfromendingitsethereumstreak"
+  "bitmineisoneweeklybuyawayfromendingitsethereumstreak",
+  "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
+  "openailaunchesskydivelettingchatgptcontrolyourcomputerinreal",
+  "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "etherscandisclosesserverbreachlinkedtomicrosoftvulnerabiliti"
  ],
  "slots_done": [
-  "2026-12-08 09:00",
   "2026-12-08 10:00",
   "2026-12-08 11:30",
   "2026-12-08 14:30",
@@ -561,6 +560,7 @@
   "2026-12-14 16:00",
   "2026-12-14 17:30",
   "2026-12-14 19:00",
-  "2026-12-14 20:30"
+  "2026-12-14 20:30",
+  "2026-12-14 22:00"
  ]
 }
