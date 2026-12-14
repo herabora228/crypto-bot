@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/markets/2026/11/17/nvidia-faces-first-earnings-test-without-jensen-huang-as-ai-stocks-slide",
-  "nvidiafacesfirstearningstestwithoutjensenhuangasaistocksslid",
   "https://www.coindesk.com/daybook-us/2026/11/17/crypto-s-casino-chips-are-disappearing-adding-to-pain-from-spot-etf-outflows",
   "cryptoscasinochipsaredisappearingaddingtopainfromspotetfoutf",
   "https://forklog.com/aster-usilila-zashhitu-posle-utechki-klyucha-api-koshelka",
@@ -499,10 +497,11 @@
   "https://forklog.com/majner-zabral-23-2-btc-na-1-1-mln-iz-za-oshibki-pri-perevode",
   "майнерзабрал232btcна11млниззаошибкиприпереводе",
   "https://forklog.com/news/bitkoin-razrabotchik-predupredil-o-riske-vzloma-privatnyh-klyuchej-uzhe-v-2027-godu",
-  "биткоинразработчикпредупредилорискевзломаприватныхключейужев"
+  "биткоинразработчикпредупредилорискевзломаприватныхключейужев",
+  "https://forklog.com/news/analitiki-zafiksirovali-rekordnoe-za-god-dvizhenie-634-btc-iz-fizicheskoj-serii-casascius",
+  "аналитикизафиксировалирекордноезагоддвижение634btcизфизическ"
  ],
  "slots_done": [
-  "2026-12-07 13:00",
   "2026-12-07 14:30",
   "2026-12-07 16:00",
   "2026-12-07 17:30",
@@ -561,6 +560,7 @@
   "2026-12-13 17:30",
   "2026-12-13 20:30",
   "2026-12-13 22:00",
-  "2026-12-14 09:00"
+  "2026-12-14 09:00",
+  "2026-12-14 10:00"
  ]
 }
