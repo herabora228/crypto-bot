@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/news/ai/reuters-kitaj-obuchal-ii-modeli-na-otvetah-amerikanskih-sistem",
-  "reutersкитайобучалиимоделинаответахамериканскихсистем",
   "https://decrypt.co/383533/movie2k-defendant-could-hand-over-40000-bitcoin-to-end-trial-and-stay-a-billionaire",
   "movie2kdefendantcouldhandover40000bitcointoendtrialandstayab",
   "https://forklog.com/news/braziliya-poluchila-iz-kitaya-komponenty-dvuh-kvantovyh-kompyuterov-za-14-mln",
@@ -499,10 +497,11 @@
   "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
   "openailaunchesskydivelettingchatgptcontrolyourcomputerinreal",
   "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "etherscandisclosesserverbreachlinkedtomicrosoftvulnerabiliti"
+  "etherscandisclosesserverbreachlinkedtomicrosoftvulnerabiliti",
+  "https://forklog.com/postkvantovye-podpisi-solana-pokazali-18-000-tps",
+  "постквантовыеподписиsolanaпоказали18000tps"
  ],
  "slots_done": [
-  "2026-12-08 11:30",
   "2026-12-08 14:30",
   "2026-12-08 16:00",
   "2026-12-08 17:30",
@@ -561,6 +560,7 @@
   "2026-12-14 19:00",
   "2026-12-14 20:30",
   "2026-12-14 22:00",
-  "2026-12-15 09:00"
+  "2026-12-15 09:00",
+  "2026-12-15 10:00"
  ]
 }
