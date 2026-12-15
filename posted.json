@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://decrypt.co/383551/bitcoin-tanks-ahead-anthropics-ipo-should-we-really-blame-ai",
-  "bitcointanksaheadofanthropicsiposhouldwereallyblameai",
   "https://cointelegraph.com/news/variational-series-b-bain-capital-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "baincapitalcryptoleads110mvariationalroundat15bvaluation",
   "https://cointelegraph.com/markets/bitcoin-etf-assets-three-month-low-78-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -499,10 +497,11 @@
   "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "ledgertracesprivatekeyvulnerabilitytooperatingsystembug",
   "https://forklog.com/esma-prizvalo-otkazatsya-ot-uslug-nelitsenzirovannyh-kriptoplatform",
-  "esmaпризвалоотказатьсяотуслугнелицензированныхкриптоплатформ"
+  "esmaпризвалоотказатьсяотуслугнелицензированныхкриптоплатформ",
+  "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+  "ledgertracesbitcointaprootkeyflawtorandomnessbugaffectingeig"
  ],
  "slots_done": [
-  "2026-12-08 20:30",
   "2026-12-08 22:00",
   "2026-12-09 09:00",
   "2026-12-09 10:00",
@@ -561,6 +560,7 @@
   "2026-12-15 10:00",
   "2026-12-15 11:30",
   "2026-12-15 14:30",
-  "2026-12-15 16:00"
+  "2026-12-15 16:00",
+  "2026-12-15 17:30"
  ]
 }
