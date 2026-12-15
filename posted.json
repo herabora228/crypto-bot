@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://cointelegraph.com/news/variational-series-b-bain-capital-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "baincapitalcryptoleads110mvariationalroundat15bvaluation",
   "https://cointelegraph.com/markets/bitcoin-etf-assets-three-month-low-78-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "bitcoinetfassetsfalltothreemonthlowas2026netoutflowstop25b",
   "https://www.coindesk.com/markets/2026/11/19/bitcoin-holds-above-usd63-750-but-fed-rate-hike-threats-loom-large",
@@ -499,10 +497,11 @@
   "https://forklog.com/esma-prizvalo-otkazatsya-ot-uslug-nelitsenzirovannyh-kriptoplatform",
   "esmaпризвалоотказатьсяотуслугнелицензированныхкриптоплатформ",
   "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
-  "ledgertracesbitcointaprootkeyflawtorandomnessbugaffectingeig"
+  "ledgertracesbitcointaprootkeyflawtorandomnessbugaffectingeig",
+  "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "googlecloudshutsdownblockchainnodeservicesamidinstitutionalp"
  ],
  "slots_done": [
-  "2026-12-08 22:00",
   "2026-12-09 09:00",
   "2026-12-09 10:00",
   "2026-12-09 11:30",
@@ -561,6 +560,7 @@
   "2026-12-15 11:30",
   "2026-12-15 14:30",
   "2026-12-15 16:00",
-  "2026-12-15 17:30"
+  "2026-12-15 17:30",
+  "2026-12-15 19:00"
  ]
 }
