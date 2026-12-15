@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/news/braziliya-poluchila-iz-kitaya-komponenty-dvuh-kvantovyh-kompyuterov-za-14-mln",
-  "бразилияполучилаизкитаякомпонентыдвухквантовыхкомпьютеровза1",
   "https://decrypt.co/383536/lucky-trader-banks-66000-profit-on-gta-6-meme-coin-ticker-confusion",
   "luckytraderbanks66000profitongta6memecointickerconfusion",
   "https://decrypt.co/383551/bitcoin-tanks-ahead-anthropics-ipo-should-we-really-blame-ai",
@@ -499,10 +497,11 @@
   "https://forklog.com/postkvantovye-podpisi-solana-pokazali-18-000-tps",
   "постквантовыеподписиsolanaпоказали18000tps",
   "https://forklog.com/polymarket-zapustila-novuyu-torgovuyu-sistemu-nex",
-  "polymarketзапустилановуюторговуюсистемуnex"
+  "polymarketзапустилановуюторговуюсистемуnex",
+  "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "ledgertracesprivatekeyvulnerabilitytooperatingsystembug"
  ],
  "slots_done": [
-  "2026-12-08 16:00",
   "2026-12-08 17:30",
   "2026-12-08 20:30",
   "2026-12-08 22:00",
@@ -561,6 +560,7 @@
   "2026-12-14 22:00",
   "2026-12-15 09:00",
   "2026-12-15 10:00",
-  "2026-12-15 11:30"
+  "2026-12-15 11:30",
+  "2026-12-15 14:30"
  ]
 }
