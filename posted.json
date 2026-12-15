@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/news/iosco-predupredila-o-trudnostyah-perehoda-blokchejnov-na-kvantovuyu-zashhitu",
-  "ioscoпредупредилаотрудностяхпереходаблокчейновнаквантовуюзащ",
   "https://forklog.com/h100-rassmotrit-vykup-do-10-aktsij-za-schet-bitkoin-aktivov",
   "h100рассмотритвыкупдо10акцийзасчетбиткоинактивов",
   "https://www.coindesk.com/policy/2026/11/19/trump-s-democratic-sec-pick-suggests-tokenization-policy-deserves-full-rule-process",
@@ -499,10 +497,11 @@
   "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
   "anthropicstockjumpsasclaudemakersecures19billionaustralianda",
   "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "ethereumtestsfasterstakingexitsas2binethawaitswithdrawal"
+  "ethereumtestsfasterstakingexitsas2binethawaitswithdrawal",
+  "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+  "zcashispreparingtogoquantumresistanthereshow"
  ],
  "slots_done": [
-  "2026-12-09 10:00",
   "2026-12-09 11:30",
   "2026-12-09 14:30",
   "2026-12-09 16:00",
@@ -561,6 +560,7 @@
   "2026-12-15 16:00",
   "2026-12-15 17:30",
   "2026-12-15 19:00",
-  "2026-12-15 20:30"
+  "2026-12-15 20:30",
+  "2026-12-15 22:00"
  ]
 }
