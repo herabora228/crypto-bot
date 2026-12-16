@@ -1,13 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/policy/2026/11/20/ecb-s-largarde-warns-europe-could-lose-control-of-growing-tokenized-asset-market",
-  "ecbslargardewarnseuropecouldlosecontrolofgrowingtokenizedass",
-  "https://forklog.com/ledger-vyyavila-koshelki-s-vredonosnymi-implantami-v-berline",
-  "ledgerвыявилакошелькисвредоноснымиимплантамивберлине",
-  "https://forklog.com/news/v-qcp-nazvali-usloviya-dlya-ustojchivogo-vosstanovleniya-bitkoina",
-  "вqcpназвалиусловиядляустойчивоговосстановлениябиткоина",
-  "https://decrypt.co/383732/wrapped-monero-token-collapses-99-after-13-million-hack-blamed-on-web-host",
-  "wrappedmonerotokencollapses99after13millionhackblamedonwebho",
   "https://cointelegraph.com/news/wrapped-monero-token-crashes-998-amid-suspected-135m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "wrappedmonerotokencrashes998amidsuspected135mexploit",
   "https://decrypt.co/383744/nvidia-shares-sink-52-week-low-sec-probing-accounting",
@@ -499,10 +491,17 @@
   "https://forklog.com/news/certik-prizvala-zashhitit-bitkoiny-ot-kvantovyh-atak",
   "certikпризвалазащититьбиткоиныотквантовыхатак",
   "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-  "bitcoinkeepsslidingasextremefeargripscryptomarket"
+  "bitcoinkeepsslidingasextremefeargripscryptomarket",
+  "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+  "usjusticedepartmenthitbyaipoweredhackersexploitingmicrosoftf",
+  "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
+  "nvidiasjensenhuangadmitstomoreaffairsaslegaltroublesmount",
+  "https://forklog.com/google-soglasilas-vyplatit-1-mlrd-iz-za-ii-funktsij-v-shkolnom-poiske",
+  "googleсогласиласьвыплатить1млрдиззаиифункцийвшкольномпоиске",
+  "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "bitcoinsinksbelow43kasinvestorspull780mfrometfs"
  ],
  "slots_done": [
-  "2026-12-10 09:00",
   "2026-12-10 10:00",
   "2026-12-10 11:30",
   "2026-12-10 13:00",
@@ -561,6 +560,7 @@
   "2026-12-16 13:00",
   "2026-12-16 14:30",
   "2026-12-16 16:00",
-  "2026-12-16 17:30"
+  "2026-12-16 17:30",
+  "2026-12-16 19:00"
  ]
 }
