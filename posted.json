@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/daybook-us/2026/11/20/bitcoin-stocks-and-gold-traders-getting-nervous-and-volatility-gauges-are-surging",
-  "bitcoinstocksandgoldtradersgettingnervousandvolatilitygauges",
   "https://decrypt.co/383688/moonpay-applies-for-national-trust-bank-charter-to-grow-custody-and-stablecoin-business",
   "moonpayappliesfornationaltrustbankchartertogrowcustodyandsta",
   "https://www.coindesk.com/policy/2026/11/20/ecb-s-largarde-warns-europe-could-lose-control-of-growing-tokenized-asset-market",
@@ -499,10 +497,11 @@
   "https://forklog.com/btq-technologies-privlekla-30-mln-na-kvantovuyu-zashhitu",
   "btqtechnologiesпривлекла30млннаквантовуюзащиту",
   "https://forklog.com/news/d-wave-prodala-pervyj-ventilnyj-kvantovyj-kompyuter-za-15-mln",
-  "dwaveпродалапервыйвентильныйквантовыйкомпьютерза15млн"
+  "dwaveпродалапервыйвентильныйквантовыйкомпьютерза15млн",
+  "https://forklog.com/news/certik-prizvala-zashhitit-bitkoiny-ot-kvantovyh-atak",
+  "certikпризвалазащититьбиткоиныотквантовыхатак"
  ],
  "slots_done": [
-  "2026-12-09 20:30",
   "2026-12-09 22:00",
   "2026-12-10 09:00",
   "2026-12-10 10:00",
@@ -561,6 +560,7 @@
   "2026-12-16 10:00",
   "2026-12-16 11:30",
   "2026-12-16 13:00",
-  "2026-12-16 14:30"
+  "2026-12-16 14:30",
+  "2026-12-16 16:00"
  ]
 }
