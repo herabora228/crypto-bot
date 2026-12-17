@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/chainflip-priostanovil-operatsii-iz-za-vozmozhnogo-vzloma",
-  "chainflipприостановилоперациииззавозможноговзлома",
   "https://decrypt.co/383754/ai-bubble-finally-popping-nvidia-crashes-48-wall-street-alarm",
   "istheaibubblefinallypoppingnvidiacrashes48aswallstreetexpert",
   "https://decrypt.co/383750/signal-os-level-ai-existential-threat-blocks-screenshots",
@@ -499,10 +497,11 @@
   "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "tokenizedstocksfindanunlikelygrowthengineinmemecoins",
   "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "bitcoinholdsabove45kastechstocksrallyecbraisesrates"
+  "bitcoinholdsabove45kastechstocksrallyecbraisesrates",
+  "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+  "brazilsmercadobitcoinreopenscryptowithdrawalssixweeksafterha"
  ],
  "slots_done": [
-  "2026-12-11 09:00",
   "2026-12-11 10:00",
   "2026-12-11 11:30",
   "2026-12-11 13:00",
@@ -561,6 +560,7 @@
   "2026-12-17 11:30",
   "2026-12-17 13:00",
   "2026-12-17 14:30",
-  "2026-12-17 19:00"
+  "2026-12-17 19:00",
+  "2026-12-17 22:00"
  ]
 }
