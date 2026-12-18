@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/markets/2026/11/21/bitcoin-bounces-9-from-two-year-low-to-retake-usd60-000-as-traders-eye-monday-s-stock-open",
-  "bitcoinreboundsabove60000after18billioncryptoliquidationwave",
   "https://forklog.com/news/chainflip-predlozhil-hakeru-10-za-vozvrat-ukradennyh-12-mln",
   "chainflipпредложилхакеру10завозвратукраденных12млн",
   "https://forklog.com/news/sec-obvinila-vosem-kompanij-v-hishhenii-37-mln-cherez-fejkovye-kriptoplatformy",
@@ -499,10 +497,11 @@
   "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
   "morningminuteanthropicoffers100mtotestclaudesbiologyideas",
   "https://forklog.com/news/vzlom-servisa-otzyvov-privel-k-utechke-dannyh-klientov-ledger",
-  "взломсервисаотзывовпривелкутечкеданныхклиентовledger"
+  "взломсервисаотзывовпривелкутечкеданныхклиентовledger",
+  "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "bitgetsecuresdubailicenseforspotandmargincryptotrading"
  ],
  "slots_done": [
-  "2026-12-11 19:00",
   "2026-12-11 20:30",
   "2026-12-12 09:00",
   "2026-12-12 10:00",
@@ -561,6 +560,7 @@
   "2026-12-18 10:00",
   "2026-12-18 11:30",
   "2026-12-18 13:00",
-  "2026-12-18 14:30"
+  "2026-12-18 14:30",
+  "2026-12-18 16:00"
  ]
 }
