@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/news/kraken-sohranila-sdelki-s-bitkoinom-po-tsene-vdvoe-nizhe-rynka",
-  "krakenсохраниласделкисбиткоиномпоценевдвоенижерынка",
   "https://decrypt.co/383752/fraudsters-fake-crypto-exchanges-steal-37-million-sec",
   "fraudstersusedfakecryptoexchangestosteal37millionsecalleges",
   "https://decrypt.co/383756/gta-6-leaker-dangles-pc-port-15-million-crypto-pump",
@@ -499,10 +497,11 @@
   "https://forklog.com/news/circle-predlozhila-rasshirit-podderzhku-postkvantovyh-podpisej-v-ethereum",
   "circleпредложиларасширитьподдержкупостквантовыхподписейвethe",
   "https://forklog.com/news/ai/na-ilona-maska-podali-v-sud-posle-smerti-polzovatelya-grok",
-  "наилонамаскаподаливсудпослесмертипользователяgrok"
+  "наилонамаскаподаливсудпослесмертипользователяgrok",
+  "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+  "bitcoindevelopersdroptripwireinrevisedquantumeraupgradepland"
  ],
  "slots_done": [
-  "2026-12-11 16:00",
   "2026-12-11 17:30",
   "2026-12-11 19:00",
   "2026-12-11 20:30",
@@ -561,6 +560,7 @@
   "2026-12-17 22:00",
   "2026-12-18 09:00",
   "2026-12-18 10:00",
-  "2026-12-18 11:30"
+  "2026-12-18 11:30",
+  "2026-12-18 13:00"
  ]
 }
