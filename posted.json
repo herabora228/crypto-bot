@@ -1,9 +1,5 @@
 {
  "posted": [
-  "https://decrypt.co/383752/fraudsters-fake-crypto-exchanges-steal-37-million-sec",
-  "fraudstersusedfakecryptoexchangestosteal37millionsecalleges",
-  "https://decrypt.co/383756/gta-6-leaker-dangles-pc-port-15-million-crypto-pump",
-  "gta6leakerdanglesapcportbehinda15millioncryptopump",
   "https://www.coindesk.com/markets/2026/11/21/bitcoin-bounces-9-from-two-year-low-to-retake-usd60-000-as-traders-eye-monday-s-stock-open",
   "bitcoinreboundsabove60000after18billioncryptoliquidationwave",
   "https://forklog.com/news/chainflip-predlozhil-hakeru-10-za-vozvrat-ukradennyh-12-mln",
@@ -499,10 +495,13 @@
   "https://forklog.com/news/ai/na-ilona-maska-podali-v-sud-posle-smerti-polzovatelya-grok",
   "наилонамаскаподаливсудпослесмертипользователяgrok",
   "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-  "bitcoindevelopersdroptripwireinrevisedquantumeraupgradepland"
+  "bitcoindevelopersdroptripwireinrevisedquantumeraupgradepland",
+  "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+  "morningminuteanthropicoffers100mtotestclaudesbiologyideas",
+  "https://forklog.com/news/vzlom-servisa-otzyvov-privel-k-utechke-dannyh-klientov-ledger",
+  "взломсервисаотзывовпривелкутечкеданныхклиентовledger"
  ],
  "slots_done": [
-  "2026-12-11 17:30",
   "2026-12-11 19:00",
   "2026-12-11 20:30",
   "2026-12-12 09:00",
@@ -561,6 +560,7 @@
   "2026-12-18 09:00",
   "2026-12-18 10:00",
   "2026-12-18 11:30",
-  "2026-12-18 13:00"
+  "2026-12-18 13:00",
+  "2026-12-18 14:30"
  ]
 }
