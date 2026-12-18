@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/news/chainflip-predlozhil-hakeru-10-za-vozvrat-ukradennyh-12-mln",
-  "chainflipпредложилхакеру10завозвратукраденных12млн",
   "https://forklog.com/news/sec-obvinila-vosem-kompanij-v-hishhenii-37-mln-cherez-fejkovye-kriptoplatformy",
   "secобвинилавосемькомпанийвхищении37млнчерезфейковыекриптопла",
   "https://forklog.com/news/ai/signal-ogranichit-dostup-ii-assistentov-k-perepiskam-polzovatelej",
@@ -499,10 +497,11 @@
   "https://forklog.com/news/vzlom-servisa-otzyvov-privel-k-utechke-dannyh-klientov-ledger",
   "взломсервисаотзывовпривелкутечкеданныхклиентовledger",
   "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "bitgetsecuresdubailicenseforspotandmargincryptotrading"
+  "bitgetsecuresdubailicenseforspotandmargincryptotrading",
+  "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "bitcoinreclaims45kasjapanraisesinterestratesto31yearhigh"
  ],
  "slots_done": [
-  "2026-12-11 20:30",
   "2026-12-12 09:00",
   "2026-12-12 10:00",
   "2026-12-12 11:30",
@@ -561,6 +560,7 @@
   "2026-12-18 11:30",
   "2026-12-18 13:00",
   "2026-12-18 14:30",
-  "2026-12-18 16:00"
+  "2026-12-18 16:00",
+  "2026-12-18 19:00"
  ]
 }
