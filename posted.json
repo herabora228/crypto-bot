@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://decrypt.co/383743/googles-quantum-chip-beats-classical-limits-in-impossible-game-tests-105-qubits",
-  "googlesquantumchipbeatsclassicallimitsinimpossiblegame",
   "https://www.coindesk.com/tech/2026/11/22/bitcoin-s-quantum-security-challenge-extends-to-bridges-custodians-and-millions-of-coins",
   "bitcoinsquantumsecuritychallengeextendstobridgescustodiansan",
   "https://forklog.com/openrouter-snyal-markirovku-konfidentsialnosti-s-ryada-ii-modelej-minimax",
@@ -499,10 +497,11 @@
   "https://forklog.com/uchastnika-operatsii-protiv-maduro-priznali-vinovnym-po-delu-o-stavkah-na-polymarket",
   "участникаоперациипротивмадуропризналивиновнымподелуоставкахн",
   "https://forklog.com/pyat-indejskih-plemen-poluchat-sobstvennuyu-platformu-rynkov-predskazanij-na-baze-kalshi",
-  "пятьиндейскихплеменполучатсобственнуюплатформурынковпредсказ"
+  "пятьиндейскихплеменполучатсобственнуюплатформурынковпредсказ",
+  "https://forklog.com/news/fbr-raskrylo-podstavnuyu-kriptokompaniyu-hakerov-iz-kndr",
+  "фбрраскрылоподставнуюкриптокомпаниюхакеровизкндр"
  ],
  "slots_done": [
-  "2026-12-12 17:30",
   "2026-12-12 19:00",
   "2026-12-12 20:30",
   "2026-12-12 22:00",
@@ -561,6 +560,7 @@
   "2026-12-19 10:00",
   "2026-12-19 11:30",
   "2026-12-19 13:00",
-  "2026-12-19 14:30"
+  "2026-12-19 14:30",
+  "2026-12-19 17:30"
  ]
 }
