@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/aave-uvelichil-limit-zajmov-v-usdc-do-4-mlrd-v-seti-ethereum",
-  "aaveувеличиллимитзаймоввusdcдо4млрдвсетиethereum",
   "https://cointelegraph.com/news/bitcoin-17k-kraken-canadian-dollar-market-trades-stand?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "bitcoinbrieflydropsto17konkrakenexchangeupholdstrades",
   "https://cointelegraph.com/opinion/future-onchain-fx-could-start-with-users-not-institutional-liquidity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -499,10 +497,11 @@
   "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
   "coinbasedropsidentityverificationprovideraftercustomerdatabr",
   "https://forklog.com/news/kriptonalogi-i-sroki-za-majning-v-rf-chto-izmenilos",
-  "криптоналогиисрокизамайнингврфчтоизменилось"
+  "криптоналогиисрокизамайнингврфчтоизменилось",
+  "https://forklog.com/v-bittensor-poyavilsya-ekstrennyj-tormoz-na-sluchaj-kvantovyh-atak",
+  "вbittensorпоявилсяэкстренныйтормознаслучайквантовыхатак"
  ],
  "slots_done": [
-  "2026-12-12 13:00",
   "2026-12-12 14:30",
   "2026-12-12 16:00",
   "2026-12-12 17:30",
@@ -561,6 +560,7 @@
   "2026-12-18 19:00",
   "2026-12-18 20:30",
   "2026-12-19 09:00",
-  "2026-12-19 10:00"
+  "2026-12-19 10:00",
+  "2026-12-19 11:30"
  ]
 }
