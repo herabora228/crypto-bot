@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/",
-  "moreonthependingoversighthearingsstateofcrypto",
   "https://forklog.com/v-ssha-predlozhili-voznagrazhdat-informatorov-o-narusheniyah-na-rynkah-predskazanij",
   "всшапредложиливознаграждатьинформаторовонарушенияхнарынкахпр",
   "https://forklog.com/news/otkrytyj-interes-po-bitkoinu-na-binance-upal-pochti-na-40",
@@ -499,10 +497,11 @@
   "https://forklog.com/news/bitkoin-majnery-obespechili-sebe-v-tehase-dostup-k-energomoshhnostyam-na-9-7-gvt",
   "биткоинмайнерыобеспечилисебевтехаседоступкэнергомощностямна9",
   "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "microsoftacceleratespostquantumencryptiondevelopmentreuters"
+  "microsoftacceleratespostquantumencryptiondevelopmentreuters",
+  "https://forklog.com/news/canton-network-vnedrila-postkvantovuyu-zashhitu-tranzaktsij",
+  "cantonnetworkвнедрилапостквантовуюзащитутранзакций"
  ],
  "slots_done": [
-  "2026-12-13 10:00",
   "2026-12-13 11:30",
   "2026-12-13 13:00",
   "2026-12-13 14:30",
@@ -561,6 +560,7 @@
   "2026-12-20 09:00",
   "2026-12-20 10:00",
   "2026-12-20 11:30",
-  "2026-12-20 13:00"
+  "2026-12-20 13:00",
+  "2026-12-20 14:30"
  ]
 }
