@@ -1,9 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/tech/2026/11/22/bitcoin-s-quantum-security-challenge-extends-to-bridges-custodians-and-millions-of-coins",
-  "bitcoinsquantumsecuritychallengeextendstobridgescustodiansan",
-  "https://forklog.com/openrouter-snyal-markirovku-konfidentsialnosti-s-ryada-ii-modelej-minimax",
-  "openrouterснялмаркировкуконфиденциальностисрядаиимоделейmini",
   "https://cointelegraph.com/news/upbit-bithumb-suspend-cyber-transfers-bridge-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "southkoreanexchangeshaltcybertransfersamidsuspectedbridgeexp",
   "https://cointelegraph.com/news/chainflip-12m-crypto-hack-10-percent-bounty?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -499,10 +495,13 @@
   "https://forklog.com/pyat-indejskih-plemen-poluchat-sobstvennuyu-platformu-rynkov-predskazanij-na-baze-kalshi",
   "пятьиндейскихплеменполучатсобственнуюплатформурынковпредсказ",
   "https://forklog.com/news/fbr-raskrylo-podstavnuyu-kriptokompaniyu-hakerov-iz-kndr",
-  "фбрраскрылоподставнуюкриптокомпаниюхакеровизкндр"
+  "фбрраскрылоподставнуюкриптокомпаниюхакеровизкндр",
+  "https://forklog.com/news/ai/openai-predstavila-dokazatelstvo-rangovoj-chasti-odnoj-iz-zadach-tysyacheletiya",
+  "openaiпредставиладоказательстворанговойчастиоднойиззадачтыся",
+  "https://forklog.com/ni-odin-zapushhennyj-v-2026-godu-mem-token-ne-dostig-kapitalizatsii-1-mlrd",
+  "ниодинзапущенныйв2026годумемтокеннедостигкапитализации1млрд"
  ],
  "slots_done": [
-  "2026-12-12 20:30",
   "2026-12-12 22:00",
   "2026-12-13 09:00",
   "2026-12-13 10:00",
@@ -561,6 +560,7 @@
   "2026-12-19 13:00",
   "2026-12-19 14:30",
   "2026-12-19 17:30",
-  "2026-12-20 09:00"
+  "2026-12-20 09:00",
+  "2026-12-20 10:00"
  ]
 }
