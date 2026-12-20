@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://cointelegraph.com/news/chainflip-12m-crypto-hack-10-percent-bounty?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "chainflipconfirms12mhackoffersattacker10bounty",
   "https://www.coindesk.com/",
   "moreonthependingoversighthearingsstateofcrypto",
   "https://forklog.com/v-ssha-predlozhili-voznagrazhdat-informatorov-o-narusheniyah-na-rynkah-predskazanij",
@@ -499,10 +497,11 @@
   "https://forklog.com/ni-odin-zapushhennyj-v-2026-godu-mem-token-ne-dostig-kapitalizatsii-1-mlrd",
   "ниодинзапущенныйв2026годумемтокеннедостигкапитализации1млрд",
   "https://forklog.com/news/bitkoin-majnery-obespechili-sebe-v-tehase-dostup-k-energomoshhnostyam-na-9-7-gvt",
-  "биткоинмайнерыобеспечилисебевтехаседоступкэнергомощностямна9"
+  "биткоинмайнерыобеспечилисебевтехаседоступкэнергомощностямна9",
+  "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "microsoftacceleratespostquantumencryptiondevelopmentreuters"
  ],
  "slots_done": [
-  "2026-12-13 09:00",
   "2026-12-13 10:00",
   "2026-12-13 11:30",
   "2026-12-13 13:00",
@@ -561,6 +560,7 @@
   "2026-12-19 17:30",
   "2026-12-20 09:00",
   "2026-12-20 10:00",
-  "2026-12-20 11:30"
+  "2026-12-20 11:30",
+  "2026-12-20 13:00"
  ]
 }
