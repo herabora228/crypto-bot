@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/news/ai/anthropic-zapustila-claude-ship-dlya-avtomaticheskoj-proverki-i-odobreniya-koda",
-  "anthropicзапустилаclaudeshipдляавтоматическойпроверкииодобре",
   "https://www.coindesk.com/markets/2026/11/24/bitcoin-falls-below-usd60-000-as-rally-on-jensen-huang-s-nvidia-return-fades",
   "bitcoinfallsbelow60000asrallyonjensenhuangsnvidiareturnfades",
   "https://forklog.com/kriptoinflyuenser-ansem-podtverdil-vzlom-ego-pump-wallet",
@@ -499,10 +497,11 @@
   "https://forklog.com/hakery-ne-peremeshhali-73-ukradennyh-u-polzovatelej-coldcard-bitkoinov",
   "хакерынеперемещали73украденныхупользователейcoldcardбиткоино",
   "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "bitcoinslipsbelow46kafter900minweeklyetfoutflows"
+  "bitcoinslipsbelow46kafter900minweeklyetfoutflows",
+  "https://forklog.com/news/ottok-eth-iz-tornado-cash-uskorilsya-posle-preduprezhdeniya-dzhastina-drejka",
+  "оттокethизtornadocashускорилсяпослепредупрежденияджастинадре"
  ],
  "slots_done": [
-  "2026-12-14 10:00",
   "2026-12-14 13:00",
   "2026-12-14 14:30",
   "2026-12-14 16:00",
@@ -561,6 +560,7 @@
   "2026-12-20 20:30",
   "2026-12-21 09:00",
   "2026-12-21 10:00",
-  "2026-12-21 11:30"
+  "2026-12-21 11:30",
+  "2026-12-21 13:00"
  ]
 }
