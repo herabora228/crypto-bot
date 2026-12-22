@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://decrypt.co/383963/openai-changes-chatgpt-drastically-cut-usage-limits",
-  "openaischangestochatgptcoulddrasticallycutusagelimitsforpayi",
   "https://cointelegraph.com/news/ethereum-foundation-keccak-256-counter-quantum-ai-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "ethereumfoundationbackskeccak256tocounterquantumaithreats",
   "https://forklog.com/news/nvidia-soglasilas-vyplatit-290-mln-po-isku-aktsionerov-iz-za-majninga",
@@ -499,10 +497,11 @@
   "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
   "swedishprosecutorstargetvpnfriendlycryptocasinorainbet",
   "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "bitcoinholdsnear45kaschipstocksfallinvestorsawaitusinflation"
+  "bitcoinholdsnear45kaschipstocksfallinvestorsawaitusinflation",
+  "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "vaneckjoinsraceforstablecoinreservesaheadofgeniusactrollout"
  ],
  "slots_done": [
-  "2026-12-15 20:30",
   "2026-12-15 22:00",
   "2026-12-16 09:00",
   "2026-12-16 10:00",
@@ -561,6 +560,7 @@
   "2026-12-22 14:30",
   "2026-12-22 16:00",
   "2026-12-22 17:30",
-  "2026-12-22 19:00"
+  "2026-12-22 19:00",
+  "2026-12-22 20:30"
  ]
 }
