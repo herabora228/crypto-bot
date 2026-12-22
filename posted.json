@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/tech/2026/11/25/south-korean-crypto-exchange-bithumb-warns-of-phishing-after-deeper-october-breach-probe",
-  "southkoreancryptoexchangebithumbwarnsofphishingafterdeeperoc",
   "https://decrypt.co/383962/ukraine-passes-law-to-legalize-and-tax-its-crypto-market-from-july-2027",
   "ukrainepasseslawtolegalizeandtaxitscryptomarketfromjuly2027",
   "https://decrypt.co/383963/openai-changes-chatgpt-drastically-cut-usage-limits",
@@ -499,10 +497,11 @@
   "https://forklog.com/yuzhnaya-koreya-podgotovit-pravila-dlya-transgranichnyh-stejblkoinov",
   "южнаякореяподготовитправиладлятрансграничныхстейблкоинов",
   "https://forklog.com/parlament-ekvadora-odobril-dopusk-stejblkoinov-k-platezhnoj-sisteme",
-  "парламентэквадораодобрилдопускстейблкоиновкплатежнойсистеме"
+  "парламентэквадораодобрилдопускстейблкоиновкплатежнойсистеме",
+  "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
+  "swedishprosecutorstargetvpnfriendlycryptocasinorainbet"
  ],
  "slots_done": [
-  "2026-12-15 17:30",
   "2026-12-15 19:00",
   "2026-12-15 20:30",
   "2026-12-15 22:00",
@@ -561,6 +560,7 @@
   "2026-12-22 11:30",
   "2026-12-22 13:00",
   "2026-12-22 14:30",
-  "2026-12-22 16:00"
+  "2026-12-22 16:00",
+  "2026-12-22 17:30"
  ]
 }
