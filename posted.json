@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://cointelegraph.com/news/ethereum-foundation-keccak-256-counter-quantum-ai-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "ethereumfoundationbackskeccak256tocounterquantumaithreats",
   "https://forklog.com/news/nvidia-soglasilas-vyplatit-290-mln-po-isku-aktsionerov-iz-za-majninga",
   "nvidiaсогласиласьвыплатить290млнпоискуакционеровиззамайнинга",
   "https://cointelegraph.com/news/zcash-users-migrate-zec-supply-sapling-pool-retirement?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -499,10 +497,11 @@
   "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "bitcoinholdsnear45kaschipstocksfallinvestorsawaitusinflation",
   "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "vaneckjoinsraceforstablecoinreservesaheadofgeniusactrollout"
+  "vaneckjoinsraceforstablecoinreservesaheadofgeniusactrollout",
+  "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "geminiexpandspredictionmarketbusinessascryptotradingslows"
  ],
  "slots_done": [
-  "2026-12-15 22:00",
   "2026-12-16 09:00",
   "2026-12-16 10:00",
   "2026-12-16 11:30",
@@ -561,6 +560,7 @@
   "2026-12-22 16:00",
   "2026-12-22 17:30",
   "2026-12-22 19:00",
-  "2026-12-22 20:30"
+  "2026-12-22 20:30",
+  "2026-12-22 22:00"
  ]
 }
