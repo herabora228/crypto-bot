@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://cointelegraph.com/news/eu-55-billion-ai-quantum-computing-investment-fund?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "euseeksupto55bforaiandquantumcomputingfundreport",
   "https://forklog.com/news/verbovshhik-rabotnikov-skam-tsentrov-v-kambodzhe-poluchil-21-god-tyurmy",
   "вербовщикработниковскамцентроввкамбоджеполучил21годтюрьмы",
   "https://cointelegraph.com/news/hong-kong-central-bank-platform-tokenized-debt-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -499,10 +497,11 @@
   "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "bitminereaches5ofethersupplydespite11binpaperlosses",
   "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "jpmorganextendsblockchaindepositservicestojapaneselenders"
+  "jpmorganextendsblockchaindepositservicestojapaneselenders",
+  "https://forklog.com/news/ai/glava-microsoft-prizval-snizit-stoimost-zashhity-ot-ii-ugroz",
+  "главаmicrosoftпризвалснизитьстоимостьзащитыотииугроз"
  ],
  "slots_done": [
-  "2026-12-15 09:00",
   "2026-12-15 10:00",
   "2026-12-15 11:30",
   "2026-12-15 14:30",
@@ -561,6 +560,7 @@
   "2026-12-21 19:00",
   "2026-12-21 20:30",
   "2026-12-21 22:00",
-  "2026-12-22 09:00"
+  "2026-12-22 09:00",
+  "2026-12-22 10:00"
  ]
 }
