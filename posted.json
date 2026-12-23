@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://cointelegraph.com/news/spain-moves-grant-financial-watchdog-power-freeze-crypto-accounts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "spainmovestograntfinancialwatchdogpowertofreezecryptoaccount",
   "https://forklog.com/news/ai/issledovanie-pered-osennej-rasprodazhej-aktsii-ii-kompanij-pokazali-priznaki-puzyrya-dotkomov",
   "исследованиепередосеннейраспродажейакциииикомпанийпоказалипр",
   "https://cointelegraph.com/news/esma-overhaul-eu-mica-crypto-register-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -499,10 +497,11 @@
   "https://forklog.com/cftc-podala-v-sud-na-kaliforniyu-iz-za-kalshi",
   "cftcподалавсуднакалифорниюиззаkalshi",
   "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "bitcointradesnear47kasusinflationfuelsratehikeexpectations"
+  "bitcointradesnear47kasusinflationfuelsratehikeexpectations",
+  "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "cryptowallettrackercielotoshutdownfivemonthsaftertradingbota"
  ],
  "slots_done": [
-  "2026-12-16 20:30",
   "2026-12-16 22:00",
   "2026-12-17 09:00",
   "2026-12-17 10:00",
@@ -561,6 +560,7 @@
   "2026-12-23 14:30",
   "2026-12-23 16:00",
   "2026-12-23 17:30",
-  "2026-12-23 19:00"
+  "2026-12-23 19:00",
+  "2026-12-23 20:30"
  ]
 }
