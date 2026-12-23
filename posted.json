@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/news/nvidia-soglasilas-vyplatit-290-mln-po-isku-aktsionerov-iz-za-majninga",
-  "nvidiaсогласиласьвыплатить290млнпоискуакционеровиззамайнинга",
   "https://cointelegraph.com/news/zcash-users-migrate-zec-supply-sapling-pool-retirement?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "zcashdevsurgeuserstomigrate2ofzecsupplytoacceleratesaplingpo",
   "https://forklog.com/news/galaxy-peresmotrela-prognoz-po-bitkoinu-i-nazvala-klyuchevym-uroven-58-525",
@@ -499,10 +497,11 @@
   "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "vaneckjoinsraceforstablecoinreservesaheadofgeniusactrollout",
   "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "geminiexpandspredictionmarketbusinessascryptotradingslows"
+  "geminiexpandspredictionmarketbusinessascryptotradingslows",
+  "https://forklog.com/obem-torgov-na-uniswap-v-2026-godu-prevysil-690-mlrd",
+  "объемторговнаuniswapв2026годупревысил690млрд"
  ],
  "slots_done": [
-  "2026-12-16 10:00",
   "2026-12-16 11:30",
   "2026-12-16 13:00",
   "2026-12-16 14:30",
@@ -561,6 +560,7 @@
   "2026-12-22 19:00",
   "2026-12-22 20:30",
   "2026-12-22 22:00",
-  "2026-12-23 09:00"
+  "2026-12-23 09:00",
+  "2026-12-23 10:00"
  ]
 }
