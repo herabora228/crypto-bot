@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade",
-  "ethereumsetsdecember15datefordelayedglamsterdamtestnetupgrad",
   "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound",
   "bitcoinoncoursetoendsevenweeklosingstreakwhiletrailingstockr",
   "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
@@ -499,10 +497,11 @@
   "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
   "theyearinbitcoin2026warandcryptographythreatsscareinvestors",
   "https://forklog.com/news/issledovatel-otsenil-stoimost-bitkoin-perevodov-s-kvantovoj-zashhitoj",
-  "исследовательоценилстоимостьбиткоинпереводовсквантовойзащито"
+  "исследовательоценилстоимостьбиткоинпереводовсквантовойзащито",
+  "https://forklog.com/cielo-finance-zakroet-servisy-otslezhivaniya-i-torgovli-kriptovalyutami",
+  "cielofinanceзакроетсервисыотслеживанияиторговликриптовалютам"
  ],
  "slots_done": [
-  "2026-12-17 11:30",
   "2026-12-17 13:00",
   "2026-12-17 14:30",
   "2026-12-17 19:00",
@@ -561,6 +560,7 @@
   "2026-12-23 20:30",
   "2026-12-23 22:00",
   "2026-12-24 09:00",
-  "2026-12-24 10:00"
+  "2026-12-24 10:00",
+  "2026-12-24 11:30"
  ]
 }
