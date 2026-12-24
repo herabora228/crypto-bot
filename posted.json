@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://decrypt.co/384218/could-ai-break-bitcoin-not-yet-research-firm-k33-says",
-  "couldaibreakbitcoinnotyetresearchfirmk33says",
   "https://forklog.com/cryptorium/chto-takoe-postkvantovye-sertifikaty",
   "чтотакоепостквантовыесертификаты",
   "https://forklog.com/news/ai/openai-obvinila-apple-v-krazhe-kommercheskih-tajn-i-davlenii-na-postavshhikov",
@@ -499,10 +497,11 @@
   "https://forklog.com/news/issledovateli-predupredili-o-kvantovoj-ugroze-dlya-usdt-i-usdc",
   "исследователипредупредилиоквантовойугрозедляusdtиusdc",
   "https://forklog.com/dolya-uyazvimyh-dlya-kvantovyh-kompyuterov-bitkoinov-upala-do-27-2",
-  "доляуязвимыхдляквантовыхкомпьютеровбиткоиновупаладо272"
+  "доляуязвимыхдляквантовыхкомпьютеровбиткоиновупаладо272",
+  "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "butternetworkurgesuserstorevoketokenapprovalsasexploitlosses"
  ],
  "slots_done": [
-  "2026-12-18 09:00",
   "2026-12-18 10:00",
   "2026-12-18 11:30",
   "2026-12-18 13:00",
@@ -561,6 +560,7 @@
   "2026-12-24 13:00",
   "2026-12-24 14:30",
   "2026-12-24 16:00",
-  "2026-12-24 17:30"
+  "2026-12-24 17:30",
+  "2026-12-24 19:00"
  ]
 }
