@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-  "latviascentralbankpushesbackonbitcoinreserveplanstakescautio",
   "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
   "aiusageissoaringbutspendinghasstalledhereswhatitmeans",
   "https://forklog.com/mask-rasskazal-o-zainteresovannosti-google-v-dopolnitelnyh-moshhnostyah-spacex",
@@ -499,10 +497,11 @@
   "https://forklog.com/tramp-poobeshhal-podpisat-zakon-ob-ogranichenii-eksporta-ii-chipov-v-kitaj",
   "трамппообещалподписатьзаконобограниченииэкспортаиичиповвкита",
   "https://forklog.com/news/coinbase-podtverdila-krazhu-korporativnyh-sredstv",
-  "coinbaseподтвердилакражукорпоративныхсредств"
+  "coinbaseподтвердилакражукорпоративныхсредств",
+  "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "bitcointaps50kbutglassnodewarnsthemarketbottommaynotbein"
  ],
  "slots_done": [
-  "2026-12-19 10:00",
   "2026-12-19 11:30",
   "2026-12-19 13:00",
   "2026-12-19 14:30",
@@ -561,6 +560,7 @@
   "2026-12-25 11:30",
   "2026-12-25 13:00",
   "2026-12-25 14:30",
-  "2026-12-25 16:00"
+  "2026-12-25 16:00",
+  "2026-12-25 17:30"
  ]
 }
