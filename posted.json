@@ -1,9 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
-  "tetheradds10millioninbitdeerstockafterholdingthroughan87drop",
-  "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
-  "bankofjapanexploresbringingstablecoinsandtokenizedfinanceint",
   "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
   "latviascentralbankpushesbackonbitcoinreserveplanstakescautio",
   "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
@@ -499,10 +495,13 @@
   "https://forklog.com/news/ai/glava-signal-dopustila-ischeznovenie-privatnyh-perepisok-cherez-dva-goda",
   "главаsignalдопустилаисчезновениеприватныхпереписокчерездваго",
   "https://forklog.com/news/smi-softbank-otlozhil-ipo-razrabotchika-ii-kampusa-za-500-mlrd",
-  "смиsoftbankотложилipoразработчикаиикампусаза500млрд"
+  "смиsoftbankотложилipoразработчикаиикампусаза500млрд",
+  "https://forklog.com/tramp-poobeshhal-podpisat-zakon-ob-ogranichenii-eksporta-ii-chipov-v-kitaj",
+  "трамппообещалподписатьзаконобограниченииэкспортаиичиповвкита",
+  "https://forklog.com/news/coinbase-podtverdila-krazhu-korporativnyh-sredstv",
+  "coinbaseподтвердилакражукорпоративныхсредств"
  ],
  "slots_done": [
-  "2026-12-19 09:00",
   "2026-12-19 10:00",
   "2026-12-19 11:30",
   "2026-12-19 13:00",
@@ -561,6 +560,7 @@
   "2026-12-25 10:00",
   "2026-12-25 11:30",
   "2026-12-25 13:00",
-  "2026-12-25 14:30"
+  "2026-12-25 14:30",
+  "2026-12-25 16:00"
  ]
 }
