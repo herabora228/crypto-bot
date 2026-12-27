@@ -1,9 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/news/ai/ii-bum-stolknulsya-s-neozhidannym-defitsitom-kroshechnyh-elektronnyh-komponentov",
-  "иибумстолкнулсяснеожиданнымдефицитомкрошечныхэлектронныхкомп",
-  "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
-  "tomleesbitmineadds125minethereumcitingfearsencryptionmaybecr",
   "https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship",
   "thisaisystemautomaticallyfindswaystobeatnationstateinternetc",
   "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
@@ -499,10 +495,13 @@
   "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "bitcoinsgovernmentadoptioncamewithaheftypricetagin2026",
   "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
-  "theyearinpredictionmarkets2026insidertradingrumblesregulator"
+  "theyearinpredictionmarkets2026insidertradingrumblesregulator",
+  "https://forklog.com/news/ai/smi-volna-ii-atak-zatronula-bolee-50-platezhnyh-organizatsij-kitaya",
+  "смиволнаииатакзатронулаболее50платежныхорганизацийкитая",
+  "https://forklog.com/v-paribu-zayavili-ob-ispolzovanii-ii-pri-vzlome-birzhi-na-13-mln",
+  "вparibuзаявилиобиспользованиииипривзломебиржина13млн"
  ],
  "slots_done": [
-  "2026-12-21 17:30",
   "2026-12-21 19:00",
   "2026-12-21 20:30",
   "2026-12-21 22:00",
@@ -561,6 +560,7 @@
   "2026-12-27 13:00",
   "2026-12-27 14:30",
   "2026-12-27 16:00",
-  "2026-12-27 17:30"
+  "2026-12-27 17:30",
+  "2026-12-27 19:00"
  ]
 }
