@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
-  "topcryptographersformreviewgroupasrumorsswirloveraibreakthro",
   "https://forklog.com/kitajskie-fiziki-prevzoshli-tochku-bezubytochnosti-v-avtonomnoj-korrektsii-kvantovyh-oshibok",
   "китайскиефизикипревзошлиточкубезубыточностивавтономнойкоррек",
   "https://forklog.com/ryad-rossijskih-brokerov-otlozhil-zapusk-torgov-usdt-iz-za-nds",
@@ -499,10 +497,11 @@
   "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
   "theyearinxrp2026ripplebecomesabankasxrpbreaksbelow1",
   "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "uscryptoregulationtheyearinreviewandwhatsatstakein2027"
+  "uscryptoregulationtheyearinreviewandwhatsatstakein2027",
+  "https://forklog.com/usdc-poteryal-pochti-40-kapitalizatsii-v-seti-solana-s-nachala-goda",
+  "usdcпотерялпочти40капитализациивсетиsolanaсначалагода"
  ],
  "slots_done": [
-  "2026-12-21 09:00",
   "2026-12-21 10:00",
   "2026-12-21 11:30",
   "2026-12-21 13:00",
@@ -561,6 +560,7 @@
   "2026-12-26 19:00",
   "2026-12-26 20:30",
   "2026-12-26 22:00",
-  "2026-12-27 09:00"
+  "2026-12-27 09:00",
+  "2026-12-27 10:00"
  ]
 }
