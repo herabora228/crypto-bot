@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
-  "nvidiashuangpushesbackonchinaspyconcernsaheadofcloseddoorcon",
   "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "nvidiaceofacescloseddoorcongressionalpaneloverchinasecurityc",
   "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
@@ -499,10 +497,11 @@
   "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "chinawarnsofcryptominingmalwaretargetingaidevelopers",
   "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "cubastrikeclouds50kbtcpriceoutlookthreethingstoknowinbitcoin"
+  "cubastrikeclouds50kbtcpriceoutlookthreethingstoknowinbitcoin",
+  "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "nomuraagreestosellcryptosubsidiarylaserdigitaltomarex"
  ],
  "slots_done": [
-  "2026-12-22 10:00",
   "2026-12-22 11:30",
   "2026-12-22 13:00",
   "2026-12-22 14:30",
@@ -561,6 +560,7 @@
   "2026-12-27 22:00",
   "2026-12-28 09:00",
   "2026-12-28 10:00",
-  "2026-12-28 11:30"
+  "2026-12-28 11:30",
+  "2026-12-28 13:00"
  ]
 }
