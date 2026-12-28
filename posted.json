@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
-  "lasvegasfraudstergets12yearsinprisonfor24millionfakeaicrypto",
   "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
   "nvidiashuangpushesbackonchinaspyconcernsaheadofcloseddoorcon",
   "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -499,10 +497,11 @@
   "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "the10bquestionwhereiscryptosafeafter2026",
   "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "chinawarnsofcryptominingmalwaretargetingaidevelopers"
+  "chinawarnsofcryptominingmalwaretargetingaidevelopers",
+  "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "cubastrikeclouds50kbtcpriceoutlookthreethingstoknowinbitcoin"
  ],
  "slots_done": [
-  "2026-12-22 09:00",
   "2026-12-22 10:00",
   "2026-12-22 11:30",
   "2026-12-22 13:00",
@@ -561,6 +560,7 @@
   "2026-12-27 19:00",
   "2026-12-27 22:00",
   "2026-12-28 09:00",
-  "2026-12-28 10:00"
+  "2026-12-28 10:00",
+  "2026-12-28 11:30"
  ]
 }
