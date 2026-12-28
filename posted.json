@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://decrypt.co/384300/jensen-huang-to-face-congress-amid-reports-megaspeed-booked-13b-for-nvidia-hardware",
-  "jensenhuangtofacecongressamidreportsmegaspeedbooked13bfornvi",
   "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
   "lasvegasfraudstergets12yearsinprisonfor24millionfakeaicrypto",
   "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
@@ -499,10 +497,11 @@
   "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
   "theyearingaming2026aichangesthegame",
   "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "the10bquestionwhereiscryptosafeafter2026"
+  "the10bquestionwhereiscryptosafeafter2026",
+  "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "chinawarnsofcryptominingmalwaretargetingaidevelopers"
  ],
  "slots_done": [
-  "2026-12-21 22:00",
   "2026-12-22 09:00",
   "2026-12-22 10:00",
   "2026-12-22 11:30",
@@ -561,6 +560,7 @@
   "2026-12-27 17:30",
   "2026-12-27 19:00",
   "2026-12-27 22:00",
-  "2026-12-28 09:00"
+  "2026-12-28 09:00",
+  "2026-12-28 10:00"
  ]
 }
