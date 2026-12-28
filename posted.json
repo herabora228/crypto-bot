@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "trumpbackedworldlibertyfacesoccreviewoverusd1depeg",
   "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "dutchcopdutchcopjailedforstealingcryptousingpolicerecords",
   "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
@@ -499,10 +497,11 @@
   "https://forklog.com/v-velo-finance-zayavili-o-komprometatsii-733-koshelkov-s-tokenami-velo",
   "вvelofinanceзаявилиокомпрометации733кошельковстокенамиvelo",
   "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
-  "trumpdropsbombsoncubabitcoindropsbelow48000"
+  "trumpdropsbombsoncubabitcoindropsbelow48000",
+  "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "ethereuml2hpptoshutdownmainnetmigratetobase"
  ],
  "slots_done": [
-  "2026-12-22 17:30",
   "2026-12-22 19:00",
   "2026-12-22 20:30",
   "2026-12-22 22:00",
@@ -561,6 +560,7 @@
   "2026-12-28 14:30",
   "2026-12-28 16:00",
   "2026-12-28 17:30",
-  "2026-12-28 19:00"
+  "2026-12-28 19:00",
+  "2026-12-28 20:30"
  ]
 }
