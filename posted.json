@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
-  "liveupdatesbitcoinholdingnear60000withinterestratesbackonthe",
   "https://forklog.com/news/spotovye-obemy-torgov-bitkoinom-vyrosli-na-33-na-fone-noyabrskogo-obvala",
   "спотовыеобъемыторговбиткоиномвырослина33нафоненоябрьскогообв",
   "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -499,10 +497,11 @@
   "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "ethereuml2hpptoshutdownmainnetmigratetobase",
   "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "bitcoinetfsextendchristmasrecoverywith449min3dayinflows"
+  "bitcoinetfsextendchristmasrecoverywith449min3dayinflows",
+  "https://forklog.com/detsentralizovannaya-birzha-turbos-finance-v-seti-sui-obyavila-o-zakrytii",
+  "децентрализованнаябиржаturbosfinanceвсетиsuiобъявилаозакрыти"
  ],
  "slots_done": [
-  "2026-12-22 22:00",
   "2026-12-23 09:00",
   "2026-12-23 10:00",
   "2026-12-23 11:30",
@@ -561,6 +560,7 @@
   "2026-12-28 19:00",
   "2026-12-28 20:30",
   "2026-12-29 09:00",
-  "2026-12-29 10:00"
+  "2026-12-29 10:00",
+  "2026-12-29 11:30"
  ]
 }
