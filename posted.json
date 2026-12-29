@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
-  "perplexityfendedoffanautonomousaihackerusingitsownai",
   "https://forklog.com/news/ai/anb-prizvalo-uskorit-perehod-na-postkvantovuyu-kriptografiyu-posle-otkrytij-ii-kompanij",
   "анбпризвалоускоритьпереходнапостквантовуюкриптографиюпослеот",
   "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
@@ -499,10 +497,11 @@
   "https://forklog.com/artemis-zakryla-kriptovalyutnoe-napravlenie-posle-sdelki-s-token-terminal",
   "artemisзакрылакриптовалютноенаправлениепослесделкисtokenterm",
   "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "stablecoinsarechangingwallstreetsthinkingonblockchainskraken"
+  "stablecoinsarechangingwallstreetsthinkingonblockchainskraken",
+  "https://forklog.com/news/ai/glava-microsoft-usomnilsya-chto-bum-ii-sdelaet-zhizn-lyudej-luchshe",
+  "главаmicrosoftусомнилсячтобумиисделаетжизньлюдейлучше"
  ],
  "slots_done": [
-  "2026-12-23 13:00",
   "2026-12-23 14:30",
   "2026-12-23 16:00",
   "2026-12-23 17:30",
@@ -561,6 +560,7 @@
   "2026-12-29 11:30",
   "2026-12-29 13:00",
   "2026-12-29 14:30",
-  "2026-12-29 16:00"
+  "2026-12-29 16:00",
+  "2026-12-29 17:30"
  ]
 }
