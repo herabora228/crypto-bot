@@ -1,9 +1,5 @@
 {
  "posted": [
-  "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "exclusivehowthorchainreopenedethertradingafterthe15bbybithac",
-  "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
-  "youvebeenservedbinancesendscourtorderstohackersusingbitcoind",
   "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
   "cryptoprimebrokerfalconxweighscapitalraiseaheadofpotentialus",
   "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
@@ -499,10 +495,13 @@
   "https://forklog.com/detsentralizovannaya-birzha-turbos-finance-v-seti-sui-obyavila-o-zakrytii",
   "децентрализованнаябиржаturbosfinanceвсетиsuiобъявилаозакрыти",
   "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "bitcoincapitaloutflowshitrecordpaceasrealizedcapfalls66"
+  "bitcoincapitaloutflowshitrecordpaceasrealizedcapfalls66",
+  "https://forklog.com/news/ai/anthropic-udalila-iz-claude-desktop-skrytyj-modul-sbora-dannyh-o-kompyuterah",
+  "anthropicудалилаизclaudedesktopскрытыймодульсбораданныхокомп",
+  "https://forklog.com/artemis-zakryla-kriptovalyutnoe-napravlenie-posle-sdelki-s-token-terminal",
+  "artemisзакрылакриптовалютноенаправлениепослесделкисtokenterm"
  ],
  "slots_done": [
-  "2026-12-23 10:00",
   "2026-12-23 11:30",
   "2026-12-23 13:00",
   "2026-12-23 14:30",
@@ -561,6 +560,7 @@
   "2026-12-29 09:00",
   "2026-12-29 10:00",
   "2026-12-29 11:30",
-  "2026-12-29 13:00"
+  "2026-12-29 13:00",
+  "2026-12-29 14:30"
  ]
 }
