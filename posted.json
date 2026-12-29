@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://forklog.com/news/spotovye-obemy-torgov-bitkoinom-vyrosli-na-33-na-fone-noyabrskogo-obvala",
-  "спотовыеобъемыторговбиткоиномвырослина33нафоненоябрьскогообв",
   "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "exclusivehowthorchainreopenedethertradingafterthe15bbybithac",
   "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
@@ -499,10 +497,11 @@
   "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "bitcoinetfsextendchristmasrecoverywith449min3dayinflows",
   "https://forklog.com/detsentralizovannaya-birzha-turbos-finance-v-seti-sui-obyavila-o-zakrytii",
-  "децентрализованнаябиржаturbosfinanceвсетиsuiобъявилаозакрыти"
+  "децентрализованнаябиржаturbosfinanceвсетиsuiобъявилаозакрыти",
+  "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "bitcoincapitaloutflowshitrecordpaceasrealizedcapfalls66"
  ],
  "slots_done": [
-  "2026-12-23 09:00",
   "2026-12-23 10:00",
   "2026-12-23 11:30",
   "2026-12-23 13:00",
@@ -561,6 +560,7 @@
   "2026-12-28 20:30",
   "2026-12-29 09:00",
   "2026-12-29 10:00",
-  "2026-12-29 11:30"
+  "2026-12-29 11:30",
+  "2026-12-29 13:00"
  ]
 }
