@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
-  "bitcoinplungesdoubledigitsasbigtechurgesswitchtopostquantumc",
   "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
   "morningminutebitcoinplummetsasthensawarnspostquantumcryptone",
   "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
@@ -499,10 +497,11 @@
   "https://forklog.com/news/ai/glava-microsoft-usomnilsya-chto-bum-ii-sdelaet-zhizn-lyudej-luchshe",
   "главаmicrosoftусомнилсячтобумиисделаетжизньлюдейлучше",
   "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "cryptoexchangebrasilbitcoinhaltsoperationsaftersuspected67mh"
+  "cryptoexchangebrasilbitcoinhaltsoperationsaftersuspected67mh",
+  "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+  "oneoftheworldstopbitcoinminingnationsisnowminingforthestate"
  ],
  "slots_done": [
-  "2026-12-23 16:00",
   "2026-12-23 17:30",
   "2026-12-23 19:00",
   "2026-12-23 20:30",
@@ -561,6 +560,7 @@
   "2026-12-29 14:30",
   "2026-12-29 16:00",
   "2026-12-29 17:30",
-  "2026-12-29 19:00"
+  "2026-12-29 19:00",
+  "2026-12-29 20:30"
  ]
 }
