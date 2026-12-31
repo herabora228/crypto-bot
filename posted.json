@@ -1,7 +1,5 @@
 {
  "posted": [
-  "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
-  "thisweekcryptorememberedwhatitsnamemeans",
   "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "trumpmediarevealsbitcoinloantermsasselloffpressurescollatera",
   "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -499,10 +497,11 @@
   "https://forklog.com/news/mnenie-satoshi-nakamoto-majnil-bitkoin-na-playstation-3",
   "мнениесатошинакамотомайнилбиткоиннаplaystation3",
   "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "aserialhackerbittensorattackerswalletslinkedto19incidents"
+  "aserialhackerbittensorattackerswalletslinkedto19incidents",
+  "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+  "outofcryptointoaiwhytreasuryfirmsswappedtokensfordatacenters"
  ],
  "slots_done": [
-  "2026-12-24 09:00",
   "2026-12-24 10:00",
   "2026-12-24 11:30",
   "2026-12-24 13:00",
@@ -561,6 +560,7 @@
   "2026-12-29 22:00",
   "2026-12-30 09:00",
   "2026-12-30 10:00",
-  "2026-12-31 14:30"
+  "2026-12-31 14:30",
+  "2026-12-31 22:00"
  ]
 }
